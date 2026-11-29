@@ -49,10 +49,10 @@
     "necessidadeLegend": "O que você precisa?",
     "necessidadeHint": "Escolha uma",
     "options": {
-      "automacao": "Automação",
-      "software": "Software",
+      "infraestrutura": "Infraestrutura & Segurança",
+      "automacao": "Automações",
       "desenvolvimentoWeb": "Desenvolvimento web",
-      "produtoDigital": "Produto digital",
+      "saas": "SaaS & MicroSaaS",
       "outro": "Outro"
     },
     "successTitle": "Mensagem recebida.",
