@@ -1,26 +1,28 @@
 {
   "ServiceDesenvolvimentoWeb": {
-    "metaTitle": "Desenvolvimento de sites e landing pages",
-    "metaDescription": "Sites institucionais, landing pages e páginas de produto pensados para transformar visitas em contatos, ou para renovar um site que não comunica o que a empresa faz.",
+    "metaTitle": "Desenvolvimento web: sites, aplicações e sistemas sob medida",
+    "metaDescription": "Sites institucionais, landing pages, aplicações web, portais e sistemas personalizados com integrações a APIs, pensados para a realidade do seu negócio.",
     "eyebrow": "O que fazemos",
     "title": "Desenvolvimento Web",
-    "lead": "Sites e páginas que vendem — não só existem.",
+    "lead": "Criamos experiências digitais e aplicações web que transformam ideias em ferramentas funcionais para o seu negócio.",
     "sections": [
       {
         "title": "O que inclui",
-        "body": "Sites institucionais, landing pages e páginas de produto pensadas para converter visita em contato, não só para existir no ar."
+        "body": "Sites institucionais e landing pages pensados para converter visita em contato, e aplicações web, portais e sistemas personalizados desenhados para a realidade específica do negócio, não um software genérico adaptado à força."
       },
       {
         "title": "Quando faz sentido",
-        "body": "Quando o site atual não comunica o que a empresa faz, não tem um caminho claro até o contato, ou simplesmente não existe ainda."
+        "body": "Quando o site atual não comunica o que a empresa faz ou não leva até o contato, ou quando planilhas e ferramentas genéricas já não dão conta de um processo específico demais para uma solução pronta."
       }
     ],
     "examplesLabel": "Exemplos de aplicação",
     "examples": [
-      "Landing pages para campanhas e lançamentos",
       "Sites institucionais",
-      "Páginas de produto com foco em conversão",
-      "Otimização de sites existentes que não vendem"
+      "Landing pages",
+      "Aplicações web",
+      "Portais",
+      "Sistemas personalizados e ferramentas internas",
+      "Integrações com APIs"
     ],
     "ctaTitle": "Seu site comunica o que sua empresa faz de verdade?",
     "ctaBody": "Manda o link do que você tem hoje — a gente dá uma opinião honesta antes de propor qualquer coisa.",

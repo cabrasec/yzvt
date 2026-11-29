@@ -1,14 +1,14 @@
 {
   "ServiceAutomacoes": {
-    "metaTitle": "Business process and customer service automation",
-    "metaDescription": "We automate customer service on WhatsApp, Instagram and email, confirmations, messaging and data syncing between systems.",
+    "metaTitle": "Process automation, integrations and customer service",
+    "metaDescription": "We connect tools and automate processes: customer service and WhatsApp, integrations between systems and APIs, workflows, notifications and AI applied to processes.",
     "eyebrow": "What we do",
     "title": "Automation",
-    "lead": "Repetitive tasks happening on their own, so the team can spend time on what actually needs attention.",
+    "lead": "We connect tools and automate processes to cut repetitive work and make your operation more efficient.",
     "sections": [
       {
         "title": "What's included",
-        "body": "We automate contact with customers and partners across channels like WhatsApp, Instagram and email, plus internal routines that today depend on someone copying information from one system to another."
+        "body": "We automate customer service and customer contact across channels like WhatsApp, Instagram and email, integrate systems and APIs that don't talk to each other today, and build workflows for routines that depend on someone copying information from one place to another. When it makes sense, we apply artificial intelligence to classify, answer or route requests."
       },
       {
         "title": "When it makes sense",
@@ -17,10 +17,13 @@
     ],
     "examplesLabel": "Where it applies",
     "examples": [
-      "WhatsApp support and Instagram orders",
-      "Automatic confirmations and customer follow-up",
-      "Syncing data between systems",
-      "Administrative routines and messaging"
+      "Customer service automation",
+      "Integrations between systems",
+      "WhatsApp automation",
+      "Administrative processes",
+      "Notifications and workflows",
+      "Artificial intelligence applied to processes",
+      "API and tool integrations"
     ],
     "ctaTitle": "Is there a task that repeats every single day?",
     "ctaBody": "Tell us how it works today — we'll assess whether it can be automated and how.",
