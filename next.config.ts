@@ -40,6 +40,29 @@ const nextConfig: NextConfig = {
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];
   },
+  // Cloud e Softwares & Plataformas deixaram de ser páginas próprias (o
+  // conteúdo foi absorvido por Infraestrutura & Segurança e por
+  // Desenvolvimento Web / SaaS & MicroSaaS). permanent: true = 308, preserva
+  // o SEO das URLs antigas. redirects() do next.config roda antes do
+  // middleware (next-intl), então a URL antiga nunca chega a ser roteada por
+  // locale — e o destino é uma página que existe, sem risco de loop.
+  async redirects() {
+    const moved = [
+      { from: "cloud", to: "infraestrutura" },
+      { from: "softwares-plataformas", to: "desenvolvimento-web" },
+    ];
+    return moved.flatMap(({ from, to }) => [
+      { source: `/o-que-fazemos/${from}`, destination: `/o-que-fazemos/${to}`, permanent: true },
+      // pt é o padrão sem prefixo (localePrefix "as-needed"): /pt/... vai
+      // direto para a URL sem prefixo, sem um segundo redirect do next-intl.
+      { source: `/pt/o-que-fazemos/${from}`, destination: `/o-que-fazemos/${to}`, permanent: true },
+      {
+        source: `/:locale(en|es)/o-que-fazemos/${from}`,
+        destination: `/:locale/o-que-fazemos/${to}`,
+        permanent: true,
+      },
+    ]);
+  },
 };
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");

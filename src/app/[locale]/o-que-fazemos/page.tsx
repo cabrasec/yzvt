@@ -25,10 +25,8 @@ export async function generateMetadata({
 // duplica o conteúdo das páginas individuais) — só o slug/href é dado local.
 const services = [
   { slug: "infraestrutura", namespace: "ServiceInfraestrutura" },
-  { slug: "cloud", namespace: "ServiceCloud" },
   { slug: "automacoes", namespace: "ServiceAutomacoes" },
   { slug: "desenvolvimento-web", namespace: "ServiceDesenvolvimentoWeb" },
-  { slug: "softwares-plataformas", namespace: "ServiceSoftwaresPlataformas" },
   { slug: "saas-microsaas", namespace: "ServiceSaasMicrosaas" },
 ] as const;
 
@@ -71,7 +69,7 @@ export default function ServicesIndexPage() {
 
       <section className="py-16 sm:py-20 lg:py-24">
         <Container>
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
             {services.map((service) => (
               <ServiceCard key={service.slug} {...service} readMore={t("readMore")} />
             ))}

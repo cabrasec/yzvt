@@ -12,11 +12,9 @@
     "closeMenu": "Cerrar menú",
     "ctaContact": "Hablemos",
     "services": {
-      "infraestrutura": "Infraestructura",
-      "cloud": "Cloud",
+      "infraestrutura": "Infraestructura y Seguridad",
       "automacoes": "Automatizaciones",
       "desenvolvimentoWeb": "Desarrollo Web",
-      "softwaresPlataformas": "Software & Plataformas",
       "saasMicrosaas": "SaaS & MicroSaaS"
     }
   }

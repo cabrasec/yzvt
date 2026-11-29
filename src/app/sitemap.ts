@@ -15,10 +15,8 @@ const paths = [
   "/insights/e-se-um-problema-interno-pudesse-virar-um-produto",
   "/o-que-fazemos",
   "/o-que-fazemos/infraestrutura",
-  "/o-que-fazemos/cloud",
   "/o-que-fazemos/automacoes",
   "/o-que-fazemos/desenvolvimento-web",
-  "/o-que-fazemos/softwares-plataformas",
   "/o-que-fazemos/saas-microsaas",
 ];
 

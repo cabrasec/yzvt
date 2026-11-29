@@ -11,19 +11,15 @@ import { routing, localeLabels, type AppLocale } from "@/i18n/routing";
 
 const serviceSlugs = [
   "infraestrutura",
-  "cloud",
   "automacoes",
   "desenvolvimento-web",
-  "softwares-plataformas",
   "saas-microsaas",
 ] as const;
 
 const serviceKeys = [
   "infraestrutura",
-  "cloud",
   "automacoes",
   "desenvolvimentoWeb",
-  "softwaresPlataformas",
   "saasMicrosaas",
 ] as const;
 
