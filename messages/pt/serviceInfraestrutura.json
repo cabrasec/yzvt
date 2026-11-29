@@ -1,28 +1,68 @@
 {
   "ServiceInfraestrutura": {
-    "metaTitle": "Infraestrutura de TI: servidores, redes e backup",
-    "metaDescription": "Organização de servidores, redes, backups e monitoramento para um ambiente técnico estável, documentado e que não dependa de uma única pessoa.",
+    "metaTitle": "Infraestrutura & Segurança: cloud, IaC e governança",
+    "metaDescription": "Infraestrutura cloud, infraestrutura como código, CI/CD e políticas de segurança automatizadas para um ambiente organizado, seguro e preparado para crescer.",
     "eyebrow": "O que fazemos",
-    "title": "Infraestrutura",
-    "lead": "Uma base técnica estável para o negócio crescer sem depender de remendos.",
+    "title": "Infraestrutura & Segurança",
+    "lead": "Infraestrutura tecnológica segura, organizada e automatizada para sustentar o crescimento do seu negócio.",
     "sections": [
       {
         "title": "O que inclui",
-        "body": "Organizamos servidores, redes, backups e o ambiente técnico que sustenta o dia a dia — da forma mais simples que resolve o problema, sem complexidade desnecessária."
+        "body": "Projetamos, configuramos e automatizamos o ambiente que sustenta a operação, na nuvem ou local. Isso inclui arquitetura de ambientes, infraestrutura como código (IaC), pipelines de CI/CD para infraestrutura, governança e monitoramento de recursos, com políticas de segurança aplicadas de forma automática, e não manual."
+      },
+      {
+        "title": "Cloud no tamanho certo",
+        "body": "Escolhemos e configuramos o provedor de nuvem adequado, migramos sistemas locais e ajustamos a configuração para que o custo acompanhe o uso real, sem pagar por capacidade que não é usada."
       },
       {
         "title": "Quando faz sentido",
-        "body": "Quando o crescimento da empresa começa a esbarrar em sistemas instáveis, processos manuais de manutenção ou dependência de uma única pessoa para manter tudo no ar."
+        "body": "Quando o crescimento esbarra em sistemas instáveis, manutenção manual ou dependência de uma única pessoa; quando a empresa quer ir para a nuvem sem servidor próprio; ou quando já está na nuvem, mas sem padrão, sem controle claro de acessos ou pagando mais do que devia."
       }
     ],
-    "examplesLabel": "Exemplos de aplicação",
+    "highlight": {
+      "eyebrow": "Diferencial",
+      "title": "Segurança como código, não como checklist.",
+      "body": "Em vez de depender de alguém lembrar de configurar cada recurso do jeito certo, transformamos as políticas de segurança em regras versionadas, aplicadas automaticamente a cada mudança no ambiente.",
+      "points": [
+        {
+          "title": "Padronização",
+          "body": "Todo ambiente nasce das mesmas regras, sem configuração feita à mão."
+        },
+        {
+          "title": "Consistência",
+          "body": "As políticas valem igual em teste e produção, em todas as contas e projetos."
+        },
+        {
+          "title": "Automação",
+          "body": "As verificações rodam no pipeline a cada alteração, sem etapa manual."
+        },
+        {
+          "title": "Rastreabilidade",
+          "body": "Cada regra e cada mudança ficam registradas no controle de versão: o que mudou, quando e por quê."
+        },
+        {
+          "title": "Menos tarefas manuais",
+          "body": "A equipe deixa de revisar configurações uma a uma e passa a tratar só as exceções."
+        }
+      ]
+    },
+    "examplesLabel": "Capacidades",
     "examples": [
-      "Servidores e redes organizados e documentados",
-      "Rotinas de backup e recuperação",
-      "Monitoramento para evitar que problemas cheguem ao cliente",
-      "Migração de sistemas antigos sem parar a operação"
+      "Infraestrutura cloud e migração de sistemas locais",
+      "Arquitetura e configuração de ambientes, com teste e produção separados",
+      "Infraestrutura como código (IaC) e provisionamento automatizado",
+      "Pipelines de CI/CD para infraestrutura",
+      "Governança de ambientes e políticas de segurança automatizadas",
+      "Monitoramento e gestão de recursos e custos",
+      "Rotinas de backup e recuperação"
     ],
-    "ctaTitle": "Quer uma base técnica que aguenta o crescimento?",
+    "project": {
+      "label": "Projeto demonstrativo",
+      "title": "Pipeline de políticas de segurança para ambientes cloud",
+      "body": "Desenvolvemos um pipeline que automatiza a implementação de políticas de segurança em ambientes cloud: as regras ficam versionadas junto com a infraestrutura e são aplicadas automaticamente a cada mudança.",
+      "note": "Projeto técnico desenvolvido pela Yzev para demonstrar a abordagem. Não é um case de cliente."
+    },
+    "ctaTitle": "Quer uma infraestrutura segura e preparada para crescer?",
     "ctaBody": "Conte o que está travando hoje — a gente te diz com franqueza se o problema é de infraestrutura.",
     "ctaButtonLabel": "Vamos conversar"
   }

@@ -1,28 +1,68 @@
 {
   "ServiceInfraestrutura": {
-    "metaTitle": "IT infrastructure: servers, networks and backup",
-    "metaDescription": "Organized servers, networks, backups and monitoring for a stable, documented technical environment that doesn't depend on a single person.",
+    "metaTitle": "Infrastructure & Security: cloud, IaC and governance",
+    "metaDescription": "Cloud infrastructure, infrastructure as code, CI/CD and automated security policies for an environment that is organized, secure and ready to grow.",
     "eyebrow": "What we do",
-    "title": "Infrastructure",
-    "lead": "A stable technical foundation for the business to grow without relying on patchwork fixes.",
+    "title": "Infrastructure & Security",
+    "lead": "Secure, organized and automated technology infrastructure to support your business as it grows.",
     "sections": [
       {
         "title": "What's included",
-        "body": "We organize servers, networks, backups and the technical environment that keeps day-to-day operations running — in the simplest way that solves the problem, without unnecessary complexity."
+        "body": "We design, configure and automate the environment your operation runs on, in the cloud or on-premise. That covers environment architecture, infrastructure as code (IaC), CI/CD pipelines for infrastructure, resource governance and monitoring, with security policies enforced automatically rather than by hand."
+      },
+      {
+        "title": "Right-sized cloud",
+        "body": "We choose and configure the right cloud provider, migrate on-premise systems and tune the setup so costs track real usage, without paying for capacity nobody uses."
       },
       {
         "title": "When it makes sense",
-        "body": "When the company's growth starts running into unstable systems, manual maintenance work, or dependence on a single person to keep everything running."
+        "body": "When growth runs into unstable systems, manual maintenance or dependence on a single person; when the company wants to move to the cloud without running its own servers; or when it's already in the cloud but without standards, without clear access control, or paying more than it should."
       }
     ],
-    "examplesLabel": "Where it applies",
+    "highlight": {
+      "eyebrow": "What sets us apart",
+      "title": "Security as code, not as a checklist.",
+      "body": "Instead of relying on someone to remember to configure every resource the right way, we turn security policies into versioned rules that are applied automatically with every change to the environment.",
+      "points": [
+        {
+          "title": "Standardization",
+          "body": "Every environment is built from the same rules, with no hand-made configuration."
+        },
+        {
+          "title": "Consistency",
+          "body": "Policies apply the same way in test and production, across every account and project."
+        },
+        {
+          "title": "Automation",
+          "body": "Checks run in the pipeline on every change, with no manual step."
+        },
+        {
+          "title": "Traceability",
+          "body": "Every rule and every change is recorded in version control: what changed, when and why."
+        },
+        {
+          "title": "Less manual work",
+          "body": "The team stops reviewing configurations one by one and only deals with the exceptions."
+        }
+      ]
+    },
+    "examplesLabel": "Capabilities",
     "examples": [
-      "Organized, documented servers and networks",
-      "Backup and recovery routines",
-      "Monitoring to catch problems before customers do",
-      "Migrating legacy systems without stopping operations"
+      "Cloud infrastructure and migration of on-premise systems",
+      "Environment architecture and configuration, with separate test and production",
+      "Infrastructure as code (IaC) and automated provisioning",
+      "CI/CD pipelines for infrastructure",
+      "Environment governance and automated security policies",
+      "Resource and cost monitoring and management",
+      "Backup and recovery routines"
     ],
-    "ctaTitle": "Want a technical foundation that can handle growth?",
+    "project": {
+      "label": "Demonstration project",
+      "title": "Security policy pipeline for cloud environments",
+      "body": "We built a pipeline that automates the rollout of security policies in cloud environments: the rules are versioned alongside the infrastructure and applied automatically with every change.",
+      "note": "Technical project built by Yzev to demonstrate the approach. Not a client case study."
+    },
+    "ctaTitle": "Want infrastructure that's secure and ready to grow?",
     "ctaBody": "Tell us what's holding things back today — we'll tell you plainly if infrastructure is the issue.",
     "ctaButtonLabel": "Let's talk"
   }
