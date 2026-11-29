@@ -34,7 +34,7 @@ const emptyValues: FormValues = {
   botcheck: "",
 };
 
-const necessidadeOptions = ["automacao", "software", "desenvolvimentoWeb", "produtoDigital", "outro"] as const;
+const necessidadeOptions = ["infraestrutura", "automacao", "desenvolvimentoWeb", "saas", "outro"] as const;
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
