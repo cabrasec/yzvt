@@ -274,7 +274,7 @@ export function Header() {
 
             <a
               href={contatoHref}
-              className={buttonClasses("primary", "mt-2 w-full")}
+              className={buttonClasses("primary", "mt-2 min-h-11 w-full")}
               onClick={() => setMobileOpen(false)}
             >
               {t("ctaContact")}
