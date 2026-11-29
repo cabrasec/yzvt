@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent } from "react";
+import { flushSync } from "react-dom";
 import { useLocale, useTranslations } from "next-intl";
 import { ArrowRight, ChevronDown, Globe, Menu, X } from "lucide-react";
 import { Container } from "@/components/Container";
@@ -77,6 +78,24 @@ export function Header() {
     router.replace(pathname, { locale: nextLocale });
   }
 
+  // Na Home, o logo rola suavemente até o início da Session 1 (Hero) em vez
+  // de disparar uma navegação para a mesma rota. Fora da Home, segue o Link
+  // normal para "/". Ctrl/Cmd/Shift-clique continua abrindo em nova aba.
+  function handleLogoClick(event: ReactMouseEvent<HTMLAnchorElement>) {
+    if (pathname !== "/") return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+
+    const target = document.getElementById("session-1");
+    if (!target) return;
+
+    event.preventDefault();
+    // Fecha o menu mobile ANTES de medir: aberto, ele aumenta a altura do
+    // header (que está no fluxo) e o destino da rolagem sairia deslocado.
+    flushSync(() => setMobileOpen(false));
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    target.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+  }
+
   const navLinks = [
     { label: t("navInsights"), href: "/insights" as const },
     { label: t("navAbout"), href: "/quem-somos" as const },
@@ -85,7 +104,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-divider bg-bg/80 backdrop-blur">
       <Container headerWide className="flex h-20 items-center justify-between gap-4 lg:h-[86px]">
-        <Link href="/" className="no-underline">
+        <Link href="/" className="no-underline" onClick={handleLogoClick}>
           <Logo variant="horizontal" id="header-logo" gap={18} size="lg" />
         </Link>
 
