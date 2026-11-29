@@ -1,0 +1,47 @@
+{
+  "Offer": {
+    "eyebrow": "What we do",
+    "title": "Four areas, one method.",
+    "lead": "From the infrastructure that runs your operation to a product you can sell. Each area solves a different kind of business problem.",
+    "viewAll": "See all services",
+    "viewService": "See service",
+    "services": {
+      "infraestrutura": {
+        "name": "Infrastructure & Security",
+        "line": "An environment that doesn't depend on someone remembering to configure it.",
+        "examples": [
+          "Cloud migration and organization",
+          "Infrastructure as code and CI/CD",
+          "Automated security policies"
+        ]
+      },
+      "automacoes": {
+        "name": "Automation",
+        "line": "An operation that's moved past spreadsheets and copy-paste.",
+        "examples": [
+          "WhatsApp customer service",
+          "Integrations between systems",
+          "Automated admin routines"
+        ]
+      },
+      "desenvolvimentoWeb": {
+        "name": "Web Development",
+        "line": "Websites that lead to contact, and systems built for your process.",
+        "examples": [
+          "Company websites and landing pages",
+          "Portals and web applications",
+          "Internal tools"
+        ]
+      },
+      "saasMicrosaas": {
+        "name": "SaaS & MicroSaaS",
+        "line": "An internal solution that works can become a product.",
+        "examples": [
+          "MVPs and idea validation",
+          "SaaS and MicroSaaS products",
+          "Products with applied AI"
+        ]
+      }
+    }
+  }
+}

@@ -1,12 +1,38 @@
 {
   "Purpose": {
     "eyebrow": "Nosso propósito",
-    "titleLead": "Criar valor para",
-    "titleHighlight": "pequenos negócios.",
+    "titleLead": "Tecnologia que organiza",
+    "titleHighlight": "a operação.",
     "paragraph1": "Acreditamos que a tecnologia só faz sentido quando resolve um problema real do dia a dia de uma empresa.",
-    "paragraph2": "Por isso, desenvolvemos soluções sob medida, pensadas para a realidade de cada negócio e para reduzir a complexidade da operação, não para aumentá-la.",
-    "captionLine1": "Tecnologia pensada para",
-    "captionLine2": "quem toca o negócio no dia a dia.",
-    "imageAlt": "Corredor arquitetônico moderno em preto e branco, com estrutura de vidro, concreto e linhas verticais em perspectiva"
+    "paragraph2": "Por isso desenvolvemos soluções sob medida para a realidade de cada operação — para reduzir a complexidade à medida que a empresa cresce, não para aumentá-la.",
+    "principles": {
+      "understand": {
+        "title": "Entendemos a operação",
+        "body": "Antes de propor qualquer tecnologia, vemos como o trabalho acontece de verdade."
+      },
+      "design": {
+        "title": "Projetamos antes de construir",
+        "body": "Escopo, prioridades e solução definidos antes da primeira linha de código."
+      },
+      "document": {
+        "title": "Documentamos o que entregamos",
+        "body": "O que construímos fica registrado, para não depender de uma pessoa só."
+      }
+    },
+    "diagram": {
+      "beforeLabel": "Antes",
+      "beforeItems": [
+        "Informação espalhada em planilhas e mensagens",
+        "Tarefas que dependem de alguém lembrar",
+        "Retrabalho entre sistemas que não conversam"
+      ],
+      "afterLabel": "Depois",
+      "afterItems": [
+        "Um fluxo com etapas claras",
+        "O que se repete acontece sozinho",
+        "Histórico do que foi feito e por quê"
+      ],
+      "caption": "Nem todo problema precisa de um sistema novo — às vezes é só conectar o que já existe."
+    }
   }
 }

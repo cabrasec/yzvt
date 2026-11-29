@@ -1,7 +1,7 @@
 {
   "Privacidade": {
     "metaTitle": "Aviso de Privacidade",
-    "metaDescription": "Saiba como a yzevtech trata os dados pessoais enviados pelo formulário de contato do site.",
+    "metaDescription": "Saiba como a Yzev trata os dados pessoais enviados pelo formulário de contato do site.",
     "eyebrow": "Legal",
     "title": "Aviso de Privacidade",
     "lastUpdated": "Última atualização: outubro de 2026.",
@@ -12,7 +12,7 @@
       },
       {
         "title": "2. Cookies e tecnologias semelhantes",
-        "body": "O site utiliza o cookie NEXT_LOCALE, associado à navegação entre os idiomas disponíveis (português, inglês e espanhol). Na configuração observada, ele é um cookie de sessão e contém o código do idioma selecionado. Até o momento, não identificamos cookies de publicidade ou ferramentas de analytics nas verificações realizadas. Essa configuração poderá ser revista caso novos serviços ou tecnologias sejam incorporados ao site."
+        "body": "O site usa apenas o cookie NEXT_LOCALE, que guarda o idioma escolhido (português, inglês ou espanhol) durante a sessão. Não usamos cookies de publicidade nem ferramentas de analytics. Se isso mudar, este aviso será atualizado antes."
       },
       {
         "title": "3. Quais dados coletamos",

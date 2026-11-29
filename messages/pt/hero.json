@@ -1,17 +1,24 @@
 {
   "Hero": {
-    "eyebrow": "Software · IA · Infraestrutura",
-    "titleLead": "Tecnologia para empresas que querem",
-    "titleHighlight": "evoluir.",
-    "lead": "Criamos softwares, automações e soluções digitais para pequenas e médias empresas.",
-    "cta": "O que fazemos",
-    "quote": "Projetamos software como se projeta uma estrutura.",
-    "topWordIdeas": "Ideias",
-    "topWordProcesses": "Processos",
-    "topWordResults": "Resultados",
-    "bottomWordArchitecture": "Arquitetura",
-    "bottomWordTechnology": "Tecnologia",
-    "bottomWordPeople": "Pessoas",
-    "footerLine": "Tecnologia para o próximo passo"
+    "eyebrow": "Infraestrutura · Automações · Software · SaaS",
+    "titleLead": "Software projetado como uma estrutura:",
+    "titleHighlight": "feito para durar.",
+    "lead": "Sob medida, documentado e pensado para a operação de pequenas e médias empresas — da infraestrutura às automações, sistemas e produtos SaaS.",
+    "ctaPrimary": "Conversar sobre um projeto",
+    "ctaSecondary": "Ver o que fazemos",
+    "proof": {
+      "method": {
+        "label": "Método",
+        "text": "Quatro etapas, com o que você recebe em cada uma"
+      },
+      "project": {
+        "label": "Projeto demonstrativo",
+        "text": "Pipeline de políticas de segurança em cloud"
+      },
+      "insights": {
+        "label": "Insights",
+        "text": "Artigos sobre problemas reais de operação"
+      }
+    }
   }
 }

@@ -2,6 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/Container";
 import { buttonClasses } from "@/components/Button";
 import { Link } from "@/i18n/navigation";
+import { Process } from "@/components/Process";
 
 export type ServiceContent = {
   eyebrow: string;
@@ -110,6 +111,10 @@ export function ServicePage({ content }: { content: ServiceContent }) {
           </div>
         </Container>
       </section>
+
+      {/* Como seria trabalhar com a Yzev: etapas, entregáveis e papel do
+          cliente — o que um comprador procura antes de marcar uma conversa. */}
+      <Process surface="light" />
 
       <section className="theme-dark border-t border-divider bg-bg py-20 text-text sm:py-24">
         <Container>

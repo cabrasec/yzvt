@@ -6,6 +6,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
 import { routing, type AppLocale } from "@/i18n/routing";
 import { OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 import "@/styles/globals.css";
@@ -66,6 +67,10 @@ export default async function LocaleLayout({
         <NextIntlClientProvider>
           <Header />
           {children}
+          {/* Rodapé institucional em todas as páginas (antes só Home e artigos
+              tinham; "O que fazemos", serviços, "Quem somos" e Insights
+              terminavam sem saída). */}
+          <Footer />
         </NextIntlClientProvider>
       </body>
     </html>

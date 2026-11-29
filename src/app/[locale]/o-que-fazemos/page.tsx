@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
-import { ArrowRight } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { useTranslations } from "next-intl";
 import { Container } from "@/components/Container";
-import { Link } from "@/i18n/navigation";
+import { Closing } from "@/components/Closing";
+import { Process } from "@/components/Process";
+import { ServiceCard } from "@/components/services/ServiceCard";
+import { SERVICES } from "@/lib/services";
 import { buildAlternates, buildOpenGraph } from "@/lib/site";
 
 export async function generateMetadata({
@@ -21,40 +23,15 @@ export async function generateMetadata({
   };
 }
 
-// Cada card reaproveita title/lead do próprio namespace do serviço (não
-// duplica o conteúdo das páginas individuais) — só o slug/href é dado local.
-const services = [
-  { slug: "infraestrutura", namespace: "ServiceInfraestrutura" },
-  { slug: "automacoes", namespace: "ServiceAutomacoes" },
-  { slug: "desenvolvimento-web", namespace: "ServiceDesenvolvimentoWeb" },
-  { slug: "saas-microsaas", namespace: "ServiceSaasMicrosaas" },
-] as const;
-
-function ServiceCard({ slug, namespace, readMore }: { slug: string; namespace: (typeof services)[number]["namespace"]; readMore: string }) {
-  const t = useTranslations(namespace);
-  return (
-    <Link
-      href={`/o-que-fazemos/${slug}`}
-      className="group block border border-divider p-6 no-underline transition-colors duration-200 hover:border-accent-2 sm:p-8"
-    >
-      <h2 className="text-xl font-bold leading-snug tracking-[-0.01em] text-text transition-colors duration-300 group-hover:text-accent-2 sm:text-2xl">
-        {t("title")}
-      </h2>
-      <p className="mt-3 text-base text-text/70">{t("lead")}</p>
-      <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-accent-2">
-        {readMore}
-        <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />
-      </span>
-    </Link>
-  );
-}
-
+// Mesmos quatro serviços e o mesmo card da Home (src/lib/services.ts +
+// ServiceCard): a oferta tem uma forma só no site. Depois dos cards, o método
+// e uma chamada final — a página não termina mais nos cartões.
 export default function ServicesIndexPage() {
   const t = useTranslations("ServicesIndex");
 
   return (
     <main className="theme-light bg-bg text-text">
-      <section className="border-b border-divider">
+      <section className="blueprint-grid border-b border-divider">
         <Container className="py-16 sm:py-20 lg:py-24">
           <div className="max-w-2xl">
             <p className="text-xs uppercase tracking-[0.2em] text-accent">{t("eyebrow")}</p>
@@ -69,13 +46,18 @@ export default function ServicesIndexPage() {
 
       <section className="py-16 sm:py-20 lg:py-24">
         <Container>
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-            {services.map((service) => (
-              <ServiceCard key={service.slug} {...service} readMore={t("readMore")} />
+          <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {SERVICES.map((service) => (
+              <li key={service.slug}>
+                <ServiceCard service={service.key} slug={service.slug} headingLevel="h2" />
+              </li>
             ))}
-          </div>
+          </ul>
         </Container>
       </section>
+
+      <Process surface="light" />
+      <Closing />
     </main>
   );
 }

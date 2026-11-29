@@ -9,19 +9,10 @@ import { Logo } from "@/components/brand/Logo";
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
 import { routing, localeLabels, type AppLocale } from "@/i18n/routing";
 
-const serviceSlugs = [
-  "infraestrutura",
-  "automacoes",
-  "desenvolvimento-web",
-  "saas-microsaas",
-] as const;
+import { SERVICES } from "@/lib/services";
 
-const serviceKeys = [
-  "infraestrutura",
-  "automacoes",
-  "desenvolvimentoWeb",
-  "saasMicrosaas",
-] as const;
+const serviceSlugs = SERVICES.map((service) => service.slug);
+const serviceKeys = SERVICES.map((service) => service.key);
 
 export function Header() {
   const t = useTranslations("Header");
@@ -162,13 +153,13 @@ export function Header() {
               interceptação do router) sempre chega no lugar certo. */}
           <a
             href={contatoHref}
-            className="text-sm text-text no-underline hover:text-accent-2 lg:text-base"
+            className="text-sm text-text no-underline hover:text-accent-2 lg:hidden"
           >
             {t("navContact")}
           </a>
         </nav>
 
-        <div className="hidden items-center gap-5 md:flex">
+        <div className="hidden items-center gap-5 md:flex lg:gap-6">
           <div ref={langRef} className="relative">
             <button
               type="button"
@@ -198,6 +189,14 @@ export function Header() {
                 ))}
               </div>
             )}
+          </div>
+
+          {/* Contato visível como botão, não só mais um link (auditoria). */}
+          <div className="hidden lg:block">
+            <a href={contatoHref} className={buttonClasses("primary")}>
+              {t("ctaContact")}
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </a>
           </div>
         </div>
 

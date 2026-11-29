@@ -4,8 +4,8 @@ import { useLocale, useTranslations } from "next-intl";
 import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/Container";
 import { buttonClasses } from "@/components/Button";
-import { Footer } from "@/components/Footer";
 import { ArticleIndex } from "@/components/insights/ArticleIndex";
+import { ArticleMeta } from "@/components/insights/ArticleMeta";
 import { FlowChain } from "@/components/insights/FlowChain";
 import { Link } from "@/i18n/navigation";
 import { routing, type AppLocale } from "@/i18n/routing";
@@ -94,6 +94,7 @@ export default function Page() {
             <h1 className="mt-6 text-4xl font-bold leading-[1.1] tracking-[-0.02em] sm:text-5xl lg:text-[3.25rem]">
               {tMeta("perdendoClientes.title")}
             </h1>
+            <ArticleMeta insight="perdendoClientes" className="mt-5" />
             <p className="mt-6 max-w-xl text-lg text-text/75">{t("heroIntro")}</p>
             <div className="mt-10 max-w-xl">
               <div className="h-px w-16 bg-accent" aria-hidden="true" />
@@ -297,7 +298,6 @@ export default function Page() {
         </Container>
       </article>
     </main>
-    <Footer />
     </>
   );
 }

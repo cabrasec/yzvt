@@ -126,7 +126,7 @@ export function DiagnosticSignals({ items, labels }: DiagnosticSignalsProps) {
             }`}
           >
             <div className="min-w-0 flex-1">
-              <p className="text-[11px] uppercase tracking-[0.18em] text-text/60">
+              <p className="text-xs uppercase tracking-[0.18em] text-text/60">
                 <span className="text-accent">{item.number}</span> {item.kicker}
               </p>
               <p className="mt-4 max-w-lg text-lg font-semibold leading-snug sm:text-xl">

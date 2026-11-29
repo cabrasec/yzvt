@@ -5,6 +5,7 @@ import { Logo } from "@/components/brand/Logo";
 import { WhatsAppIcon } from "@/components/Closing";
 import { Link } from "@/i18n/navigation";
 import { routing, type AppLocale } from "@/i18n/routing";
+import { COMPANY } from "@/lib/company";
 import {
   CONTACT_EMAIL,
   INSTAGRAM_HANDLE,
@@ -53,6 +54,15 @@ function FooterLinkItem({
   );
 }
 
+function LinkedInIcon({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true" className={className}>
+      <rect x="3" y="3" width="18" height="18" rx="3" />
+      <path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 function InstagramIcon({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true" className={className}>
@@ -74,7 +84,7 @@ export function Footer() {
   const contatoHref = locale === routing.defaultLocale ? "/#contato" : `/${locale}/#contato`;
 
   return (
-    <footer className="border-t border-divider bg-bg text-text">
+    <footer className="theme-dark border-t border-divider bg-bg text-text">
       <Container className="py-14 sm:py-16 lg:py-20">
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:gap-16">
           <div>
@@ -82,7 +92,7 @@ export function Footer() {
               {/* Z em uma cor: o degradê verde-escuro some neste tamanho. */}
               <Logo variant="horizontal" id="footer-logo" gap={18} size="lg" markVariant="flat" />
             </Link>
-            <p className="mt-5 max-w-xs text-sm text-text/60">{t("tagline")}</p>
+            <p className="mt-5 max-w-xs text-sm text-text/70">{t("tagline")}</p>
           </div>
 
           <div>
@@ -100,6 +110,14 @@ export function Footer() {
                   {INSTAGRAM_HANDLE}
                 </a>
               </li>
+              {COMPANY.linkedinUrl && (
+                <li>
+                  <a href={COMPANY.linkedinUrl} target="_blank" rel="noopener noreferrer" className={`${linkClass} inline-flex items-center gap-2.5`}>
+                    <LinkedInIcon className="h-4 w-4 shrink-0 text-accent-2" />
+                    LinkedIn
+                  </a>
+                </li>
+              )}
               <li>
                 <a href={`mailto:${CONTACT_EMAIL}`} className={`${linkClass} inline-flex items-center gap-2.5`}>
                   <Mail className="h-4 w-4 shrink-0 text-accent-2" aria-hidden="true" />
@@ -143,8 +161,15 @@ export function Footer() {
 
         {/* Mesma largura do container que a linha de cima (border-t do footer
             é full-bleed só porque é a borda da seção). */}
-        <div className="mt-14 border-t border-divider pt-8 text-xs text-text/50">
+        {/* Dados institucionais (razão social, CNPJ, cidade) aparecem assim
+            que forem preenchidos em src/lib/company.ts. */}
+        <div className="mt-14 flex flex-col gap-2 border-t border-divider pt-8 text-sm text-text/60 sm:flex-row sm:flex-wrap sm:justify-between">
           <p>{t("copyright", { year: new Date().getFullYear() })}</p>
+          {(COMPANY.legalName || COMPANY.cnpj || COMPANY.city) && (
+            <p>
+              {[COMPANY.legalName, COMPANY.cnpj && `CNPJ ${COMPANY.cnpj}`, COMPANY.city].filter(Boolean).join(" · ")}
+            </p>
+          )}
         </div>
       </Container>
     </footer>

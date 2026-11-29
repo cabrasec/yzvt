@@ -180,6 +180,10 @@ export function Contact() {
               {t("heading")}
             </h2>
             <p className="mt-6 max-w-sm text-lg text-text/70">{t("lead")}</p>
+            <div className="mt-8 max-w-sm border-t border-divider pt-5">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-text/60">{t("afterSubmitLabel")}</p>
+              <p className="mt-2 text-base text-text/80">{t("afterSubmit")}</p>
+            </div>
 
             {/* Caminho direto para quem não quer preencher nada. Ocupa o
                 vazio que sobrava abaixo do texto. */}

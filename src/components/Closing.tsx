@@ -3,14 +3,16 @@ import { useTranslations } from "next-intl";
 import { Container } from "@/components/Container";
 import { Link } from "@/i18n/navigation";
 
-// Última assinatura da Home, entre o Contato e o Footer: não repete o
-// convite pra falar no WhatsApp (já coberto na Seção de Contato, acima) —
-// em vez disso reforça o posicionamento e encaminha pra "O que fazemos".
+import { buttonClasses } from "@/components/Button";
+
+// Chamada final das páginas internas ("O que fazemos", Insights): toda página
+// termina num próximo passo antes do rodapé. Faixa escura curta — junto com o
+// rodapé, é o único momento escuro dessas páginas.
 export function Closing() {
   const t = useTranslations("Closing");
 
   return (
-    <section className="border-t border-divider bg-bg py-16 text-text sm:py-20">
+    <section className="theme-dark border-t border-divider bg-bg py-16 text-text sm:py-20">
       <Container>
         <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-xl">
@@ -18,19 +20,12 @@ export function Closing() {
             <p className="mt-6 text-2xl font-medium leading-snug tracking-[-0.015em] sm:text-3xl">
               {t("title")}
             </p>
-            <p className="mt-4 text-text/60">{t("description")}</p>
-            <p className="mt-3 text-text/60">{t("complement")}</p>
+            <p className="mt-4 text-text/70">{t("description")}</p>
           </div>
 
-          <Link
-            href="/o-que-fazemos"
-            className="group inline-flex items-center gap-2.5 self-start border border-accent-2/70 px-6 py-3 text-sm font-semibold text-text no-underline transition-colors duration-200 hover:border-accent-2 hover:bg-accent-2/[0.06] lg:self-auto"
-          >
+          <Link href="/#contato" className={buttonClasses("primary", "self-start lg:self-auto")}>
             {t("ctaLabel")}
-            <ArrowRight
-              className="h-4 w-4 text-accent-2 transition-transform duration-200 group-hover:translate-x-1"
-              aria-hidden="true"
-            />
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>
       </Container>

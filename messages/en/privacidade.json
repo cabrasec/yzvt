@@ -1,7 +1,7 @@
 {
   "Privacidade": {
     "metaTitle": "Privacy Notice",
-    "metaDescription": "Learn how yzevtech handles the personal data submitted through the site's contact form.",
+    "metaDescription": "Learn how Yzev handles the personal data submitted through the site's contact form.",
     "eyebrow": "Legal",
     "title": "Privacy Notice",
     "lastUpdated": "Last updated: October 2026.",
@@ -12,7 +12,7 @@
       },
       {
         "title": "2. Cookies and similar technologies",
-        "body": "The site uses the NEXT_LOCALE cookie, tied to navigation between the available languages (Portuguese, English and Spanish). In the configuration we observed, it's a session cookie and holds the selected language code. As of this review, we haven't identified any advertising cookies or analytics tools in use. This may be revisited if new services or technologies are added to the site."
+        "body": "The site only uses the NEXT_LOCALE cookie, which stores the language you chose (Portuguese, English or Spanish) during your session. We don't use advertising cookies or analytics tools. If that changes, this notice will be updated first."
       },
       {
         "title": "3. What data we collect",
