@@ -31,6 +31,8 @@ export default function InfraestruturaPage() {
     ctaTitle: t("ctaTitle"),
     ctaBody: t("ctaBody"),
     ctaButtonLabel: t("ctaButtonLabel"),
+    highlight: t.raw("highlight"),
+    project: t.raw("project"),
   };
   return <ServicePage content={content} />;
 }

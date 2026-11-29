@@ -13,9 +13,18 @@ export type ServiceContent = {
   ctaTitle: string;
   ctaBody: string;
   ctaButtonLabel: string;
+  // Opcionais — hoje só Infraestrutura & Segurança usa. Reaproveitam os
+  // mesmos estilos do resto da página (eyebrow, h2, border-divider, lista).
+  highlight?: {
+    eyebrow: string;
+    title: string;
+    body: string;
+    points: { title: string; body: string }[];
+  };
+  project?: { label: string; title: string; body: string; note: string };
 };
 
-// Template único para as 6 páginas de serviço (ver src/app/[locale]/o-que-fazemos/*):
+// Template único para as 4 páginas de serviço (ver src/app/[locale]/o-que-fazemos/*):
 // cada uma só muda o conteúdo (via namespace de tradução própria), a estrutura
 // visual é a mesma — mesma gramática de hero + seções + exemplos já usada em
 // quem-somos e privacidade, "Exemplos de aplicação" reaproveita o padrão do
@@ -50,6 +59,28 @@ export function ServicePage({ content }: { content: ServiceContent }) {
               </div>
             ))}
 
+            {content.highlight && (
+              <div className="border-t border-divider pt-10">
+                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-accent-2">
+                  {content.highlight.eyebrow}
+                </p>
+                <h2 className="mt-4 text-xl font-bold leading-snug tracking-[-0.01em] sm:text-2xl">
+                  {content.highlight.title}
+                </h2>
+                <p className="mt-4 text-base text-text/75">{content.highlight.body}</p>
+                <ul className="mt-6 space-y-4">
+                  {content.highlight.points.map((point) => (
+                    <li key={point.title} className="flex gap-3 text-base text-text/75">
+                      <span className="mt-2.5 h-1 w-1 shrink-0 rounded-full bg-accent-2" aria-hidden="true" />
+                      <span>
+                        <strong className="font-semibold text-text">{point.title}</strong> — {point.body}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
             <div className="border-t border-divider pt-10">
               <p className="text-xs font-semibold uppercase tracking-[0.12em] text-accent-2">
                 {content.examplesLabel}
@@ -63,6 +94,19 @@ export function ServicePage({ content }: { content: ServiceContent }) {
                 ))}
               </ul>
             </div>
+
+            {content.project && (
+              <div className="border-t border-divider pt-10">
+                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-accent-2">
+                  {content.project.label}
+                </p>
+                <h2 className="mt-4 text-xl font-bold leading-snug tracking-[-0.01em] sm:text-2xl">
+                  {content.project.title}
+                </h2>
+                <p className="mt-4 text-base text-text/75">{content.project.body}</p>
+                <p className="mt-4 text-sm text-text/60">{content.project.note}</p>
+              </div>
+            )}
           </div>
         </Container>
       </section>
