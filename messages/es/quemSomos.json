@@ -1,10 +1,10 @@
 {
   "QuemSomos": {
     "metaTitle": "Quiénes somos",
-    "metaDescription": "Conoce yzevtech y nuestra forma de trabajar: entender el problema, diseñar la solución, construir y evolucionar software, automatizaciones y productos digitales.",
+    "metaDescription": "Conoce yzevtech y nuestra forma de trabajar: entender el problema, diseñar la solución, construir y evolucionar infraestructura, automatizaciones, software y productos digitales.",
     "heroEyebrow": "Quiénes somos",
     "heroTitle": "Tecnología para el siguiente paso.",
-    "heroLead": "Yzev crea software, automatizaciones y soluciones digitales para empresas que quieren crecer.",
+    "heroLead": "Yzev crea infraestructura, automatizaciones, software y productos digitales para empresas que quieren crecer.",
     "comoPensamosTitle": "Diseñamos tecnología a partir de problemas reales.",
     "comoPensamosParagraph1": "No todo problema necesita un sistema nuevo. No toda tarea necesita automatizarse. No toda idea necesita empezar en grande.",
     "comoPensamosParagraph2": "Primero entendemos cómo sucede el trabajo. Después pensamos qué puede simplificarse, automatizarse, convertirse en software o desarrollarse como producto.",
@@ -15,17 +15,21 @@
     },
     "oQueFazemosEyebrow": "Qué hacemos",
     "pilares": {
-      "automacaoIa": {
-        "title": "Automatización e IA",
-        "text": "Tareas repetitivas automatizadas, para que el equipo dedique tiempo a lo que realmente requiere atención."
+      "infraestrutura": {
+        "title": "Infraestructura y Seguridad",
+        "text": "Entornos organizados y automatizados, con políticas de seguridad aplicadas como código."
       },
-      "softwareWeb": {
-        "title": "Software y Web",
-        "text": "Sistemas, sitios y plataformas creados a la medida de la realidad del negocio."
+      "automacoes": {
+        "title": "Automatizaciones",
+        "text": "Herramientas conectadas y tareas repetitivas automatizadas, incluso con IA, para que el equipo dedique tiempo a lo que realmente requiere atención."
+      },
+      "desenvolvimentoWeb": {
+        "title": "Desarrollo Web",
+        "text": "Sitios, aplicaciones web y sistemas creados a la medida de la realidad del negocio."
       },
       "saasMicrosaas": {
-        "title": "SaaS y MicroSaaS",
-        "text": "Soluciones internas validadas y convertidas en productos para que otras empresas las usen."
+        "title": "SaaS & MicroSaaS",
+        "text": "Ideas y soluciones internas validadas y convertidas en productos para que otras empresas las usen."
       }
     },
     "formaDeTrabalharTitle": "Nuestra forma de trabajar",
