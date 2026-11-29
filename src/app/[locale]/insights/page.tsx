@@ -4,6 +4,8 @@ import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/Container";
+import { Closing } from "@/components/Closing";
+import { ArticleMeta } from "@/components/insights/ArticleMeta";
 import { buildAlternates, buildOpenGraph } from "@/lib/site";
 
 export async function generateMetadata({
@@ -178,6 +180,7 @@ export default function InsightsIndexPage() {
               <h2 className="text-3xl font-bold leading-tight tracking-[-0.01em] text-text transition-colors duration-300 group-hover:text-accent-2 sm:text-4xl lg:text-[2.75rem]">
                 {tMeta(`${featured.metaKey}.title`)}
               </h2>
+              <ArticleMeta insight={featured.metaKey} className="mt-5" />
               <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-accent-2">
                 {t("readInsight")}
                 <ArrowRight
@@ -191,7 +194,8 @@ export default function InsightsIndexPage() {
       </section>
 
       {/* SECUNDÁRIOS — linha de três itens menores, assimetria em relação ao
-          destaque acima; sem "Leia mais" repetido, sem data, sem autor. */}
+          destaque acima; sem "Leia mais" repetido. Autor, data e tempo de
+          leitura vêm de src/lib/insights.ts (ArticleMeta). */}
       <section className="border-t border-divider py-16 sm:py-20 lg:py-24">
         <Container>
           <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-3 lg:gap-10">
@@ -221,6 +225,7 @@ export default function InsightsIndexPage() {
                   <h3 className="mt-5 text-lg font-bold leading-snug text-text transition-colors duration-300 group-hover:text-accent-2 sm:text-xl">
                     {title}
                   </h3>
+                  <ArticleMeta insight={item.metaKey} className="mt-2" />
                   <ArrowRight
                     className="mt-3 h-4 w-4 text-accent-2 transition-transform duration-300 group-hover:translate-x-1"
                     aria-hidden="true"
@@ -231,6 +236,8 @@ export default function InsightsIndexPage() {
           </div>
         </Container>
       </section>
+
+      <Closing />
     </main>
   );
 }

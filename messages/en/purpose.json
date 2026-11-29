@@ -1,12 +1,38 @@
 {
   "Purpose": {
     "eyebrow": "Our purpose",
-    "titleLead": "Creating value for",
-    "titleHighlight": "small businesses.",
+    "titleLead": "Technology that organizes",
+    "titleHighlight": "the operation.",
     "paragraph1": "We believe technology only matters when it solves a real problem in a company's day-to-day.",
-    "paragraph2": "That's why we build tailored solutions, designed around the reality of each business to reduce the complexity of day-to-day operations, not add to it.",
-    "captionLine1": "Technology built for",
-    "captionLine2": "the people who run the business day to day.",
-    "imageAlt": "Modern black-and-white architectural corridor, with glass and concrete structure and vertical lines in perspective"
+    "paragraph2": "That's why we build tailored solutions around each operation — to reduce complexity as the company grows, not to add to it.",
+    "principles": {
+      "understand": {
+        "title": "We understand the operation",
+        "body": "Before proposing any technology, we look at how the work really happens."
+      },
+      "design": {
+        "title": "We design before we build",
+        "body": "Scope, priorities and solution defined before the first line of code."
+      },
+      "document": {
+        "title": "We document what we deliver",
+        "body": "What we build is written down, so it never depends on a single person."
+      }
+    },
+    "diagram": {
+      "beforeLabel": "Before",
+      "beforeItems": [
+        "Information scattered across spreadsheets and messages",
+        "Tasks that depend on someone remembering",
+        "Rework between systems that don't talk"
+      ],
+      "afterLabel": "After",
+      "afterItems": [
+        "One flow with clear steps",
+        "What repeats happens on its own",
+        "A record of what was done and why"
+      ],
+      "caption": "Not every problem needs a new system — sometimes it's just about connecting what already exists."
+    }
   }
 }

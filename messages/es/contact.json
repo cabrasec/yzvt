@@ -63,6 +63,8 @@
     "submit": "Enviar mensaje",
     "submitting": "Enviando...",
     "consentBefore": "Al enviar, aceptas el uso de tus datos para responder a este contacto. Consulta nuestro",
-    "consentLinkLabel": "Aviso de Privacidad"
+    "consentLinkLabel": "Aviso de Privacidad",
+    "afterSubmitLabel": "Después del envío",
+    "afterSubmit": "Una persona lee tu mensaje y responde en hasta 1 día hábil, por el canal que prefieras."
   }
 }

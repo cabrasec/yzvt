@@ -1,29 +1,31 @@
 {
   "Process": {
-    "heading": "Technology to solve what's slowing you down today.",
-    "applicationExamplesLabel": "Where it applies",
-    "cards": {
-      "comunicar": {
-        "title": "Communicate",
-        "subtitle": "Reach customers and partners right where they already are.",
-        "body": "We automate contact with customers, employees, and partners across channels like WhatsApp, Instagram, and email, so every conversation follows an organized flow instead of relying on someone to remember the next step.",
-        "complement": "This kind of automation also answers simple questions, confirms orders, and flags when a request needs a human.",
-        "examples": "WhatsApp support, orders through Instagram, automatic confirmations, and customer follow-up."
+    "eyebrow": "How we work",
+    "title": "From the problem to a system in production, in four stages.",
+    "lead": "You know what happens at each stage, what you get at the end of it, and when it's your turn to decide.",
+    "deliverableLabel": "You get",
+    "steps": {
+      "entender": {
+        "title": "Understand",
+        "body": "We talk to the people doing the work and map how it happens today, where it gets stuck and what it costs.",
+        "deliverable": "A diagnosis of the current process"
       },
-      "automatizar": {
-        "title": "Automate",
-        "subtitle": "Let repetitive work run on its own.",
-        "body": "We replace manual, repetitive tasks with automated flows that always follow the same pattern and leave a record of what was done. Your team spends less time on operational work and more time on what actually needs their attention.",
-        "complement": "This applies to processes that today depend on copying information between systems, updating spreadsheets, or repeating the same steps every day.",
-        "examples": "Restaurant orders, data syncing between systems, message sending, and administrative routines."
+      "projetar": {
+        "title": "Design",
+        "body": "We define the solution, scope and priorities before building. You approve before we start.",
+        "deliverable": "Scope document and clickable prototype"
       },
-      "criar": {
-        "title": "Create",
-        "subtitle": "A specific idea or need can grow into its own system.",
-        "body": "When there's no ready-made solution for what the business needs, we build custom software, designed for how the business actually works and ready to grow alongside it.",
-        "complement": "A project can start small, solving one specific problem, and grow over time into an internal tool or a platform your customers use.",
-        "examples": "Custom systems, web platforms, internal tools, digital products, SaaS, and MicroSaaS."
+      "construir": {
+        "title": "Build",
+        "body": "We develop in short deliveries, with versions you test along the way.",
+        "deliverable": "A system in production, with documentation"
+      },
+      "evoluir": {
+        "title": "Evolve",
+        "body": "We follow real usage and adjust as new needs come up.",
+        "deliverable": "Ongoing improvements and support"
       }
-    }
+    },
+    "note": "Timelines depend on scope and are agreed with you during the Design stage, before any commitment."
   }
 }

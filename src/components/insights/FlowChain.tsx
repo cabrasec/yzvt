@@ -37,7 +37,7 @@ function GroupLabel({ label }: { label: string }) {
     <div className="flex items-center gap-3 pb-1 pt-4 first:pt-0">
       <span aria-hidden="true" className="w-[7px] shrink-0" />
       <span aria-hidden="true" className="w-5 shrink-0" />
-      <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-accent-2">{label}</p>
+      <p className="text-xs font-semibold uppercase tracking-[0.16em] text-accent-2">{label}</p>
     </div>
   );
 }

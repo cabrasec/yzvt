@@ -63,6 +63,8 @@
     "submit": "Send message",
     "submitting": "Sending...",
     "consentBefore": "By submitting, you agree to the use of your data to respond to this contact. See our",
-    "consentLinkLabel": "Privacy Notice"
+    "consentLinkLabel": "Privacy Notice",
+    "afterSubmitLabel": "After you send it",
+    "afterSubmit": "A person reads your message and replies within 1 business day, on the channel you prefer."
   }
 }

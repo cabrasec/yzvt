@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/Container";
 import { Link } from "@/i18n/navigation";
+import { ArticleMeta } from "@/components/insights/ArticleMeta";
 
 type InsightsMetaKey =
   | "quandoPlanilha"
@@ -187,6 +188,7 @@ function CategoryTag({ children }: { children: string }) {
 }
 
 function FeaturedCard({
+  metaKey,
   href,
   image,
   alt,
@@ -198,7 +200,7 @@ function FeaturedCard({
   readMore,
 }: ThoughtCard & { category: string; title: string; alt: string; readMore: string }) {
   return (
-    <Link href={href} className={`group relative block ${light ? "theme-light" : ""}`}>
+    <Link href={href} className={`group relative block ${light ? "theme-light" : "theme-dark"}`}>
       <div className="relative aspect-[4/5] overflow-hidden bg-surface">
         {media ? media(alt) : <CardMedia src={image} alt={alt} grayscale={grayscale} />}
         <CategoryTag>{category}</CategoryTag>
@@ -207,6 +209,7 @@ function FeaturedCard({
         <h3 className="text-2xl font-bold leading-tight tracking-[-0.01em] text-text transition-colors duration-300 group-hover:text-accent-2 sm:text-3xl">
           {title}
         </h3>
+        <ArticleMeta insight={metaKey} className="mt-4" />
         <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-accent-2">
           {readMore}
           <ArrowRight
@@ -220,6 +223,7 @@ function FeaturedCard({
 }
 
 function SecondaryCard({
+  metaKey,
   href,
   image,
   alt,
@@ -233,7 +237,7 @@ function SecondaryCard({
     <Link
       href={href}
       className={`group relative flex aspect-[16/11] flex-col justify-end overflow-hidden bg-surface ${
-        light ? "theme-light" : ""
+        light ? "theme-light" : "theme-dark"
       }`}
     >
       {media ? media(alt) : <CardMedia src={image} alt={alt} grayscale={grayscale} />}
@@ -242,6 +246,7 @@ function SecondaryCard({
         <h3 className="text-lg font-bold leading-snug text-text transition-colors duration-300 group-hover:text-accent-2 sm:text-xl">
           {title}
         </h3>
+        <ArticleMeta insight={metaKey} className="mt-2" />
         <ArrowRight
           className="mt-3 h-4 w-4 text-accent-2 transition-transform duration-300 group-hover:translate-x-1"
           aria-hidden="true"
@@ -256,8 +261,9 @@ export function Thoughts() {
   const tMeta = useTranslations("InsightsMeta");
 
   return (
-    <section className="bg-bg py-20 text-text sm:py-24 lg:py-28">
+    <section className="theme-light border-t border-divider bg-bg py-20 text-text sm:py-24 lg:py-28">
       <Container>
+        <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-2xl">
           <p className="text-xs uppercase tracking-[0.2em] text-accent-2">{t("eyebrow")}</p>
           <h2 className="mt-6 text-3xl font-bold leading-[1.1] tracking-[-0.02em] sm:text-4xl lg:text-5xl">
@@ -266,6 +272,14 @@ export function Thoughts() {
             {t("titleLine2")}
           </h2>
           <p className="mt-6 max-w-lg text-lg text-text/75">{t("lead")}</p>
+        </div>
+          <Link
+            href="/insights"
+            className="group inline-flex items-center gap-2 self-start text-sm font-semibold text-accent-2 no-underline lg:self-auto"
+          >
+            {t("viewAll")}
+            <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true" />
+          </Link>
         </div>
 
         <div className="mt-12 border-t border-divider pt-12 lg:mt-16 lg:pt-16">

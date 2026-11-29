@@ -5,9 +5,9 @@ import { getTranslations } from "next-intl/server";
 import { useTranslations } from "next-intl";
 import { Container } from "@/components/Container";
 import { buttonClasses } from "@/components/Button";
-import { Footer } from "@/components/Footer";
 import { Link } from "@/i18n/navigation";
 import { ArticleIndex } from "@/components/insights/ArticleIndex";
+import { ArticleMeta } from "@/components/insights/ArticleMeta";
 import { HeroFlow } from "@/components/insights/HeroFlow";
 import { DiagnosticSignals } from "@/components/insights/DiagnosticSignals";
 import { PossibilityMap } from "@/components/insights/PossibilityMap";
@@ -103,6 +103,7 @@ export default function Page() {
             <h1 className="mt-6 text-4xl font-bold leading-[1.08] tracking-[-0.02em] sm:text-5xl lg:text-6xl">
               {metaT("quandoPlanilha.title")}
             </h1>
+            <ArticleMeta insight="quandoPlanilha" className="mt-5" />
             <p className="mt-6 max-w-md text-lg text-text/75">{t("heroIntro")}</p>
           </div>
 
@@ -295,7 +296,6 @@ export default function Page() {
         </Container>
       </article>
     </main>
-    <Footer />
     </>
   );
 }

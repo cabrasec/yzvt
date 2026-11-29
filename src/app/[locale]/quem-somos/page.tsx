@@ -6,6 +6,9 @@ import { Container } from "@/components/Container";
 import { buttonClasses } from "@/components/Button";
 import { FlowChain } from "@/components/insights/FlowChain";
 import { Link } from "@/i18n/navigation";
+import { Process } from "@/components/Process";
+import { ServiceCard } from "@/components/services/ServiceCard";
+import { SERVICES } from "@/lib/services";
 import { buildAlternates, buildOpenGraph } from "@/lib/site";
 
 // Nenhum número, cliente, equipe ou case é citado nesta página — apenas o
@@ -30,13 +33,11 @@ export async function generateMetadata({
   };
 }
 
-// Mesmos 4 serviços (e rótulos) de "O que fazemos" e do menu.
-const pilaresKeys = ["infraestrutura", "automacoes", "desenvolvimentoWeb", "saasMicrosaas"] as const;
-
-const etapasKeys = ["entender", "projetar", "construir", "evoluir"] as const;
 
 export default function QuemSomosPage() {
   const t = useTranslations("QuemSomos");
+  // Mesmas etapas do bloco de método: uma só linguagem para o processo.
+  const tProcess = useTranslations("Process");
 
   return (
     <main className="theme-light bg-bg text-text">
@@ -71,9 +72,10 @@ export default function QuemSomosPage() {
             <div className="mt-14 lg:mt-0 lg:flex lg:items-center">
               <FlowChain
                 steps={[
-                  t("comoPensamosFlow.automatizar"),
-                  t("comoPensamosFlow.criar"),
-                  t("comoPensamosFlow.evoluir"),
+                  tProcess("steps.entender.title"),
+                  tProcess("steps.projetar.title"),
+                  tProcess("steps.construir.title"),
+                  tProcess("steps.evoluir.title"),
                 ]}
                 className="w-full max-w-sm"
               />
@@ -82,49 +84,29 @@ export default function QuemSomosPage() {
         </Container>
       </section>
 
-      {/* O QUE FAZEMOS */}
-      <section className="theme-dark border-y border-divider bg-bg py-20 text-text sm:py-24">
+      {/* O QUE FAZEMOS — os mesmos quatro serviços do menu, da Home e do
+          formulário (antes esta página tinha uma terceira taxonomia). */}
+      <section className="border-t border-divider py-16 sm:py-20 lg:py-24">
         <Container>
           <p className="text-xs uppercase tracking-[0.2em] text-accent-2">
             {t("oQueFazemosEyebrow")}
           </p>
-          <div className="mt-10 grid grid-cols-1 gap-10 border-t border-divider pt-10 sm:grid-cols-2 sm:gap-8 lg:grid-cols-4">
-            {pilaresKeys.map((key) => (
-              <div key={key}>
-                <h3 className="text-xl font-bold leading-snug tracking-[-0.01em] sm:text-2xl">
-                  {t(`pilares.${key}.title`)}
-                </h3>
-                <p className="mt-3 text-text/70">{t(`pilares.${key}.text`)}</p>
-              </div>
-            ))}
-          </div>
-        </Container>
-      </section>
-
-      {/* NOSSA FORMA DE TRABALHAR */}
-      <section className="py-16 sm:py-20 lg:py-24">
-        <Container>
-          <h2 className="max-w-xl text-3xl font-bold leading-tight tracking-[-0.01em] sm:text-4xl">
-            {t("formaDeTrabalharTitle")}
+          <h2 className="mt-6 max-w-2xl text-3xl font-bold leading-tight tracking-[-0.01em] sm:text-4xl">
+            {t("oQueFazemosTitle")}
           </h2>
-
-          <FlowChain
-            steps={etapasKeys.map((key) => t(`etapas.${key}.title`))}
-            className="mt-10 max-w-md"
-          />
-
-          <div className="mt-14 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
-            {etapasKeys.map((key) => (
-              <div key={key} className="border-t border-divider pt-4">
-                <p className="text-sm font-semibold uppercase tracking-[0.1em] text-text">
-                  {t(`etapas.${key}.title`)}
-                </p>
-                <p className="mt-2 text-sm text-text/70">{t(`etapas.${key}.text`)}</p>
-              </div>
+          <ul className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {SERVICES.map((service) => (
+              <li key={service.slug}>
+                <ServiceCard service={service.key} slug={service.slug} />
+              </li>
             ))}
-          </div>
+          </ul>
         </Container>
       </section>
+
+      {/* NOSSA FORMA DE TRABALHAR — mesmo bloco de método da Home, com
+          entregáveis por etapa, no lugar da lista em texto pequeno. */}
+      <Process surface="light" />
 
       {/* ENCERRAMENTO */}
       <section className="theme-dark border-t border-divider bg-bg py-24 text-text sm:py-32">

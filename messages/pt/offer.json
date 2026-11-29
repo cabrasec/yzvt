@@ -1,0 +1,47 @@
+{
+  "Offer": {
+    "eyebrow": "O que fazemos",
+    "title": "Quatro frentes, um mesmo método.",
+    "lead": "Da infraestrutura que sustenta a operação ao produto que você pode vender. Cada frente resolve um tipo de problema de negócio.",
+    "viewAll": "Ver todos os serviços",
+    "viewService": "Ver serviço",
+    "services": {
+      "infraestrutura": {
+        "name": "Infraestrutura & Segurança",
+        "line": "Um ambiente que não depende de alguém lembrar de configurar.",
+        "examples": [
+          "Migração e organização na nuvem",
+          "Infraestrutura como código e CI/CD",
+          "Políticas de segurança automatizadas"
+        ]
+      },
+      "automacoes": {
+        "name": "Automações",
+        "line": "Uma operação que saiu da planilha e da cópia manual.",
+        "examples": [
+          "Atendimento pelo WhatsApp",
+          "Integração entre sistemas",
+          "Rotinas administrativas automáticas"
+        ]
+      },
+      "desenvolvimentoWeb": {
+        "name": "Desenvolvimento Web",
+        "line": "Sites que levam ao contato e sistemas feitos para o seu processo.",
+        "examples": [
+          "Sites institucionais e landing pages",
+          "Portais e aplicações web",
+          "Ferramentas internas"
+        ]
+      },
+      "saasMicrosaas": {
+        "name": "SaaS & MicroSaaS",
+        "line": "Uma solução interna que funciona pode virar produto.",
+        "examples": [
+          "MVPs e validação de ideias",
+          "Produtos SaaS e MicroSaaS",
+          "Produtos com IA aplicada"
+        ]
+      }
+    }
+  }
+}

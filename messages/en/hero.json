@@ -1,17 +1,24 @@
 {
   "Hero": {
-    "eyebrow": "Software · AI · Infrastructure",
-    "titleLead": "Technology for businesses that want to",
-    "titleHighlight": "evolve.",
-    "lead": "We build software, automations, and digital solutions for small and medium businesses.",
-    "cta": "What we do",
-    "quote": "We design software the way you'd design a structure.",
-    "topWordIdeas": "Ideas",
-    "topWordProcesses": "Processes",
-    "topWordResults": "Results",
-    "bottomWordArchitecture": "Architecture",
-    "bottomWordTechnology": "Technology",
-    "bottomWordPeople": "People",
-    "footerLine": "Technology for the next step"
+    "eyebrow": "Infrastructure · Automation · Software · SaaS",
+    "titleLead": "Software designed like a structure:",
+    "titleHighlight": "built to last.",
+    "lead": "Tailored, documented and designed around how small and midsize businesses actually operate — from infrastructure to automation, systems and SaaS products.",
+    "ctaPrimary": "Talk about a project",
+    "ctaSecondary": "See what we do",
+    "proof": {
+      "method": {
+        "label": "Method",
+        "text": "Four stages, with what you get at each one"
+      },
+      "project": {
+        "label": "Demo project",
+        "text": "Security policy pipeline for cloud environments"
+      },
+      "insights": {
+        "label": "Insights",
+        "text": "Articles on real operational problems"
+      }
+    }
   }
 }

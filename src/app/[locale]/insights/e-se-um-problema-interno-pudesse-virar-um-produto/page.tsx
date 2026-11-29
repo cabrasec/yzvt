@@ -5,8 +5,8 @@ import { useTranslations } from "next-intl";
 import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/Container";
 import { buttonClasses } from "@/components/Button";
-import { Footer } from "@/components/Footer";
 import { ArticleIndex } from "@/components/insights/ArticleIndex";
+import { ArticleMeta } from "@/components/insights/ArticleMeta";
 import { FlowChain } from "@/components/insights/FlowChain";
 import { Link } from "@/i18n/navigation";
 import { buildAlternates, buildOpenGraph } from "@/lib/site";
@@ -60,7 +60,7 @@ function EvolutionCaption({ steps }: { steps: string[] }) {
                 }`}
               />
               <span
-                className={`whitespace-nowrap text-[11px] uppercase tracking-[0.12em] ${
+                className={`whitespace-nowrap text-xs uppercase tracking-[0.12em] ${
                   isLast ? "font-semibold text-accent-2" : "text-text/45"
                 }`}
               >
@@ -125,6 +125,7 @@ export default function Page() {
             <h1 className="mt-6 text-4xl font-bold leading-[1.1] tracking-[-0.02em] sm:text-5xl lg:text-[3.25rem]">
               {tMeta("problemaInterno.title")}
             </h1>
+            <ArticleMeta insight="problemaInterno" className="mt-5" />
             <p className="mt-6 max-w-xl text-lg text-text/75">{t("hero.intro")}</p>
             <div className="mt-10 max-w-xl">
               <div className="h-px w-16 bg-accent" aria-hidden="true" />
@@ -348,7 +349,6 @@ export default function Page() {
         </Container>
       </article>
     </main>
-    <Footer />
     </>
   );
 }

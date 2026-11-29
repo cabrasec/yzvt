@@ -1,56 +1,15 @@
 {
   "QuemSomos": {
     "metaTitle": "About us",
-    "metaDescription": "Meet yzevtech and how we work: understand the problem, design the solution, then build and evolve infrastructure, automation, software and digital products.",
+    "metaDescription": "Meet Yzev and how we work: understand the problem, design the solution, then build and evolve infrastructure, automation, software and digital products.",
     "heroEyebrow": "About us",
     "heroTitle": "Technology for the next step.",
     "heroLead": "Yzev builds infrastructure, automations, software, and digital products for companies ready to grow.",
     "comoPensamosTitle": "We design technology from real problems.",
     "comoPensamosParagraph1": "Not every problem needs a new system. Not every task needs to be automated. Not every idea needs to start big.",
     "comoPensamosParagraph2": "We start by understanding how the work actually happens. Then we figure out what can be simplified, automated, turned into software, or built as a product.",
-    "comoPensamosFlow": {
-      "automatizar": "Automate",
-      "criar": "Build",
-      "evoluir": "Evolve"
-    },
     "oQueFazemosEyebrow": "What we do",
-    "pilares": {
-      "infraestrutura": {
-        "title": "Infrastructure & Security",
-        "text": "Organized, automated environments, with security policies enforced as code."
-      },
-      "automacoes": {
-        "title": "Automation",
-        "text": "Connected tools and repetitive tasks automated, AI included, so your team spends time on what actually needs attention."
-      },
-      "desenvolvimentoWeb": {
-        "title": "Web Development",
-        "text": "Websites, web applications, and systems built around the way your business really works."
-      },
-      "saasMicrosaas": {
-        "title": "SaaS & MicroSaaS",
-        "text": "Ideas and internal solutions validated and turned into products other companies can use."
-      }
-    },
-    "formaDeTrabalharTitle": "How we work",
-    "etapas": {
-      "entender": {
-        "title": "Understand",
-        "text": "Map the problem and understand how the work really happens."
-      },
-      "projetar": {
-        "title": "Design",
-        "text": "Find the right solution before we start building."
-      },
-      "construir": {
-        "title": "Build",
-        "text": "Turn the idea into software, automation, or a product."
-      },
-      "evoluir": {
-        "title": "Evolve",
-        "text": "Improve the solution as new needs come up."
-      }
-    },
+    "oQueFazemosTitle": "Four areas, organized by the problem they solve.",
     "closingLine1": "We don't believe in technology for technology's sake.",
     "closingLine2": "We build solutions so the next step actually makes sense.",
     "ctaContact": "Let's talk"

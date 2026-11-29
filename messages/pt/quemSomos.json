@@ -1,56 +1,15 @@
 {
   "QuemSomos": {
     "metaTitle": "Quem somos",
-    "metaDescription": "Conheça a yzevtech e nossa forma de trabalhar: entender o problema, projetar a solução, construir e evoluir infraestrutura, automações, software e produtos digitais.",
+    "metaDescription": "Conheça a Yzev e nossa forma de trabalhar: entender o problema, projetar a solução, construir e evoluir infraestrutura, automações, software e produtos digitais.",
     "heroEyebrow": "Quem somos",
     "heroTitle": "Tecnologia para o próximo passo.",
     "heroLead": "A Yzev cria infraestrutura, automações, software e produtos digitais para empresas que querem evoluir.",
     "comoPensamosTitle": "Projetamos tecnologia a partir de problemas reais.",
     "comoPensamosParagraph1": "Nem todo problema precisa de um sistema novo. Nem toda tarefa precisa ser automatizada. Nem toda ideia precisa começar grande.",
     "comoPensamosParagraph2": "Primeiro entendemos como o trabalho acontece. Depois pensamos no que pode ser simplificado, automatizado, transformado em software ou desenvolvido como produto.",
-    "comoPensamosFlow": {
-      "automatizar": "Automatizar",
-      "criar": "Criar",
-      "evoluir": "Evoluir"
-    },
     "oQueFazemosEyebrow": "O que fazemos",
-    "pilares": {
-      "infraestrutura": {
-        "title": "Infraestrutura & Segurança",
-        "text": "Ambientes organizados e automatizados, com políticas de segurança aplicadas como código."
-      },
-      "automacoes": {
-        "title": "Automações",
-        "text": "Ferramentas conectadas e tarefas repetitivas automatizadas, inclusive com IA, para que a equipe gaste tempo com o que exige atenção."
-      },
-      "desenvolvimentoWeb": {
-        "title": "Desenvolvimento Web",
-        "text": "Sites, aplicações web e sistemas construídos sob medida para a realidade do negócio."
-      },
-      "saasMicrosaas": {
-        "title": "SaaS & MicroSaaS",
-        "text": "Ideias e soluções internas validadas e transformadas em produtos para outras empresas usarem."
-      }
-    },
-    "formaDeTrabalharTitle": "Nossa forma de trabalhar",
-    "etapas": {
-      "entender": {
-        "title": "Entender",
-        "text": "Mapear o problema e entender como o trabalho realmente acontece."
-      },
-      "projetar": {
-        "title": "Projetar",
-        "text": "Encontrar a solução adequada antes de começar a construir."
-      },
-      "construir": {
-        "title": "Construir",
-        "text": "Transformar a ideia em software, automação ou produto."
-      },
-      "evoluir": {
-        "title": "Evoluir",
-        "text": "Melhorar a solução conforme novas necessidades aparecem."
-      }
-    },
+    "oQueFazemosTitle": "Quatro frentes, organizadas pelo problema que resolvem.",
     "closingLine1": "Não acreditamos em tecnologia pela tecnologia.",
     "closingLine2": "Construímos soluções para que o próximo passo faça sentido.",
     "ctaContact": "Vamos conversar"

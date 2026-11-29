@@ -1,12 +1,38 @@
 {
   "Purpose": {
     "eyebrow": "Nuestro propósito",
-    "titleLead": "Crear valor para",
-    "titleHighlight": "pequeños negocios.",
+    "titleLead": "Tecnología que ordena",
+    "titleHighlight": "la operación.",
     "paragraph1": "Creemos que la tecnología solo tiene sentido cuando resuelve un problema real del día a día de una empresa.",
-    "paragraph2": "Por eso desarrollamos soluciones a medida, pensadas para la realidad de cada negocio y para reducir la complejidad de la operación, no para aumentarla.",
-    "captionLine1": "Tecnología pensada para",
-    "captionLine2": "quienes llevan el negocio en el día a día.",
-    "imageAlt": "Corredor arquitectónico moderno en blanco y negro, con estructura de vidrio, concreto y líneas verticales en perspectiva"
+    "paragraph2": "Por eso desarrollamos soluciones a medida para la realidad de cada operación — para reducir la complejidad a medida que la empresa crece, no para aumentarla.",
+    "principles": {
+      "understand": {
+        "title": "Entendemos la operación",
+        "body": "Antes de proponer cualquier tecnología, vemos cómo sucede realmente el trabajo."
+      },
+      "design": {
+        "title": "Diseñamos antes de construir",
+        "body": "Alcance, prioridades y solución definidos antes de la primera línea de código."
+      },
+      "document": {
+        "title": "Documentamos lo que entregamos",
+        "body": "Lo que construimos queda registrado, para no depender de una sola persona."
+      }
+    },
+    "diagram": {
+      "beforeLabel": "Antes",
+      "beforeItems": [
+        "Información dispersa en hojas de cálculo y mensajes",
+        "Tareas que dependen de que alguien se acuerde",
+        "Retrabajo entre sistemas que no se comunican"
+      ],
+      "afterLabel": "Después",
+      "afterItems": [
+        "Un flujo con etapas claras",
+        "Lo que se repite ocurre solo",
+        "Historial de lo que se hizo y por qué"
+      ],
+      "caption": "No todo problema necesita un sistema nuevo — a veces basta con conectar lo que ya existe."
+    }
   }
 }
