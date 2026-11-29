@@ -30,7 +30,8 @@ export async function generateMetadata({
   };
 }
 
-const pilaresKeys = ["automacaoIa", "softwareWeb", "saasMicrosaas"] as const;
+// Mesmos 4 serviços (e rótulos) de "O que fazemos" e do menu.
+const pilaresKeys = ["infraestrutura", "automacoes", "desenvolvimentoWeb", "saasMicrosaas"] as const;
 
 const etapasKeys = ["entender", "projetar", "construir", "evoluir"] as const;
 
@@ -87,7 +88,7 @@ export default function QuemSomosPage() {
           <p className="text-xs uppercase tracking-[0.2em] text-accent-2">
             {t("oQueFazemosEyebrow")}
           </p>
-          <div className="mt-10 grid grid-cols-1 gap-10 border-t border-divider pt-10 sm:grid-cols-3 sm:gap-8">
+          <div className="mt-10 grid grid-cols-1 gap-10 border-t border-divider pt-10 sm:grid-cols-2 sm:gap-8 lg:grid-cols-4">
             {pilaresKeys.map((key) => (
               <div key={key}>
                 <h3 className="text-xl font-bold leading-snug tracking-[-0.01em] sm:text-2xl">
