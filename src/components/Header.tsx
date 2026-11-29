@@ -206,7 +206,7 @@ export function Header() {
           aria-expanded={mobileOpen}
           aria-controls="mobile-menu"
           onClick={() => setMobileOpen((open) => !open)}
-          className="flex h-9 w-9 items-center justify-center rounded-md text-text md:hidden"
+          className="-mr-2 flex h-11 w-11 items-center justify-center rounded-md text-text md:hidden"
         >
           {mobileOpen ? (
             <X className="h-5 w-5" aria-hidden="true" />
@@ -227,7 +227,7 @@ export function Header() {
               type="button"
               aria-expanded={mobileServicesOpen}
               onClick={() => setMobileServicesOpen((open) => !open)}
-              className="flex items-center justify-between py-2 text-left text-sm text-text"
+              className="flex min-h-11 items-center justify-between text-left text-base text-text"
             >
               {t("servicesNav")}
               <ChevronDown
@@ -243,7 +243,7 @@ export function Header() {
                   <li key={slug}>
                     <Link
                       href={`/o-que-fazemos/${slug}`}
-                      className="block py-1.5 text-sm text-text/80 no-underline hover:text-accent-2"
+                      className="flex min-h-11 items-center text-base text-text/80 no-underline hover:text-accent-2"
                       onClick={() => setMobileOpen(false)}
                     >
                       {t(`services.${serviceKeys[index]}`)}
@@ -257,7 +257,7 @@ export function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="py-2 text-sm text-text no-underline hover:text-accent-2"
+                className="flex min-h-11 items-center text-base text-text no-underline hover:text-accent-2"
                 onClick={() => setMobileOpen(false)}
               >
                 {link.label}
@@ -266,7 +266,7 @@ export function Header() {
 
             <a
               href={contatoHref}
-              className="py-2 text-sm text-text no-underline hover:text-accent-2"
+              className="flex min-h-11 items-center text-base text-text no-underline hover:text-accent-2"
               onClick={() => setMobileOpen(false)}
             >
               {t("navContact")}
@@ -274,12 +274,41 @@ export function Header() {
 
             <a
               href={contatoHref}
-              className={buttonClasses("primary", "mt-2 w-full")}
+              className={buttonClasses("primary", "mt-2 min-h-11 w-full")}
               onClick={() => setMobileOpen(false)}
             >
               {t("ctaContact")}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
+
+            {/* Seletor de idioma no celular — antes só existia no desktop. */}
+            <div role="group" aria-label={t("languageLabel")} className="mt-5 border-t border-divider pt-5">
+              <p className="flex items-center gap-2 text-xs uppercase tracking-[0.15em] text-text/60">
+                <Globe className="h-4 w-4" aria-hidden="true" />
+                {t("languageLabel")}
+              </p>
+              <div className="mt-3 grid grid-cols-3 gap-2">
+                {routing.locales.map((code) => (
+                  <button
+                    key={code}
+                    type="button"
+                    lang={code}
+                    aria-pressed={code === locale}
+                    onClick={() => {
+                      setMobileOpen(false);
+                      switchLocale(code);
+                    }}
+                    className={`min-h-11 rounded-md border px-2 text-sm transition-colors ${
+                      code === locale
+                        ? "border-accent-2 text-accent-2"
+                        : "border-divider text-text hover:border-accent-2 hover:text-accent-2"
+                    }`}
+                  >
+                    {localeLabels[code]}
+                  </button>
+                ))}
+              </div>
+            </div>
           </Container>
         </nav>
       )}
