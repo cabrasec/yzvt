@@ -26,7 +26,12 @@ export function Hero() {
   const t = useTranslations("Hero");
 
   return (
-    <section className="relative overflow-hidden blueprint-grid py-12 sm:py-16 lg:py-20">
+    // id="session-1": destino do logo no header. scroll-mt = altura do header
+    // sticky + 1px de borda (81px / lg:87px) para a seção não ficar coberta.
+    <section
+      id="session-1"
+      className="relative scroll-mt-[81px] overflow-hidden blueprint-grid py-12 sm:py-16 lg:scroll-mt-[87px] lg:py-20"
+    >
       <Container wide>
         <div className="relative overflow-hidden border border-dashed border-divider px-6 py-10 sm:px-10 sm:py-14 lg:px-20 lg:py-16">
           {corners.map((position) => (
