@@ -1,14 +1,14 @@
 {
   "ServiceSaasMicrosaas": {
-    "metaTitle": "Desarrollo de SaaS y MicroSaaS: del MVP al producto",
-    "metaDescription": "Convertimos herramientas internas e ideas validadas en productos SaaS o MicroSaaS, desde el primer MVP hasta una plataforma lista para otros clientes.",
+    "metaTitle": "Desarrollo de SaaS, MicroSaaS y productos digitales",
+    "metaDescription": "MVPs, productos SaaS y MicroSaaS, plataformas digitales y productos con inteligencia artificial, desde validar la idea hasta un producto listo para otros clientes.",
     "eyebrow": "Qué hacemos",
     "title": "SaaS & MicroSaaS",
-    "lead": "Una solución interna validada puede convertirse en un producto que otras empresas paguen por usar.",
+    "lead": "Desarrollamos productos digitales, plataformas y soluciones SaaS para convertir ideas y necesidades específicas en productos escalables.",
     "sections": [
       {
         "title": "Qué incluye",
-        "body": "Convertimos herramientas internas e ideas validadas en productos SaaS o MicroSaaS — desde el primer MVP hasta una plataforma lista para otros clientes."
+        "body": "Desde el primer MVP hasta una plataforma lista para otros clientes: validamos la idea, construimos la primera versión y evolucionamos el producto a medida que gana usuarios. Esto incluye convertir herramientas internas que ya funcionan en productos e incorporar inteligencia artificial cuando resuelve un problema real del usuario."
       },
       {
         "title": "Cuándo tiene sentido",
@@ -17,10 +17,13 @@
     ],
     "examplesLabel": "Dónde se aplica",
     "examples": [
-      "MVPs validados con usuarios reales",
-      "Transformar una herramienta interna en producto",
-      "Plataformas SaaS multi-cliente",
-      "MicroSaaS enfocados en un problema específico"
+      "MVPs",
+      "Productos SaaS",
+      "MicroSaaS",
+      "Plataformas digitales",
+      "Productos con inteligencia artificial",
+      "Validación y desarrollo de ideas de producto",
+      "Evolución de un MVP hacia un producto maduro"
     ],
     "ctaTitle": "¿Tienes una idea de producto que todavía no salió del papel?",
     "ctaBody": "Cuéntanos la idea — te ayudamos a pensar el primer paso para validarla antes de construir todo.",

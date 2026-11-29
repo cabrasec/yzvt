@@ -1,26 +1,28 @@
 {
   "ServiceDesenvolvimentoWeb": {
-    "metaTitle": "Website and landing page development",
-    "metaDescription": "Company websites, landing pages and product pages designed to turn visits into inquiries, or to rework a site that doesn't explain what you do.",
+    "metaTitle": "Web development: websites, web apps and custom systems",
+    "metaDescription": "Company websites, landing pages, web applications, portals and custom systems with API integrations, designed around how your business actually works.",
     "eyebrow": "What we do",
     "title": "Web Development",
-    "lead": "Websites and pages that sell — not just exist.",
+    "lead": "We build digital experiences and web applications that turn ideas into working tools for your business.",
     "sections": [
       {
         "title": "What's included",
-        "body": "Institutional websites, landing pages and product pages built to turn a visit into a contact, not just to be online."
+        "body": "Institutional websites and landing pages built to turn a visit into a contact, plus web applications, portals and custom systems designed for the business's specific reality — not off-the-shelf software forced to fit."
       },
       {
         "title": "When it makes sense",
-        "body": "When the current site doesn't communicate what the company actually does, has no clear path to contact, or simply doesn't exist yet."
+        "body": "When the current site doesn't communicate what the company does or doesn't lead visitors to get in touch, or when spreadsheets and generic tools can no longer handle a process too specific for a ready-made solution."
       }
     ],
     "examplesLabel": "Where it applies",
     "examples": [
-      "Landing pages for campaigns and launches",
       "Institutional websites",
-      "Product pages built for conversion",
-      "Optimizing existing sites that aren't selling"
+      "Landing pages",
+      "Web applications",
+      "Portals",
+      "Custom systems and internal tools",
+      "API integrations"
     ],
     "ctaTitle": "Does your site communicate what your company actually does?",
     "ctaBody": "Send us the link to what you have today — we'll give you an honest read before proposing anything.",

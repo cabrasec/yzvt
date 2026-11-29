@@ -1,14 +1,14 @@
 {
   "ServiceAutomacoes": {
-    "metaTitle": "Automação de processos e atendimento",
-    "metaDescription": "Automatizamos atendimento por WhatsApp, Instagram e e-mail, confirmações, envio de mensagens e atualização de dados entre sistemas.",
+    "metaTitle": "Automação de processos, integrações e atendimento",
+    "metaDescription": "Conectamos ferramentas e automatizamos processos: atendimento e WhatsApp, integrações entre sistemas e APIs, workflows, notificações e IA aplicada a processos.",
     "eyebrow": "O que fazemos",
     "title": "Automações",
-    "lead": "Tarefas repetitivas acontecendo sozinhas, para a equipe gastar tempo com o que exige atenção de verdade.",
+    "lead": "Conectamos ferramentas e automatizamos processos para reduzir tarefas repetitivas e tornar sua operação mais eficiente.",
     "sections": [
       {
         "title": "O que inclui",
-        "body": "Automatizamos o contato com clientes e parceiros em canais como WhatsApp, Instagram e e-mail, além de rotinas internas que hoje dependem de alguém copiar informação de um sistema para outro."
+        "body": "Automatizamos o atendimento e o contato com clientes em canais como WhatsApp, Instagram e e-mail, integramos sistemas e APIs que hoje não conversam entre si e criamos workflows para rotinas que dependem de alguém copiar informação de um lugar para outro. Quando faz sentido, aplicamos inteligência artificial para classificar, responder ou encaminhar solicitações."
       },
       {
         "title": "Quando faz sentido",
@@ -17,10 +17,13 @@
     ],
     "examplesLabel": "Exemplos de aplicação",
     "examples": [
-      "Atendimento pelo WhatsApp e pedidos pelo Instagram",
-      "Confirmações automáticas e acompanhamento de clientes",
-      "Atualização de dados entre sistemas",
-      "Rotinas administrativas e envio de mensagens"
+      "Automação de atendimento",
+      "Integrações entre sistemas",
+      "Automação de WhatsApp",
+      "Processos administrativos",
+      "Notificações e workflows",
+      "Inteligência artificial aplicada a processos",
+      "Integração de APIs e ferramentas"
     ],
     "ctaTitle": "Tem uma tarefa que se repete todo dia?",
     "ctaBody": "Conte como ela funciona hoje — a gente avalia se dá para automatizar e como.",
