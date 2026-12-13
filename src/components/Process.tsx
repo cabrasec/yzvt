@@ -61,11 +61,11 @@ export function Process({
               <h3 className="mt-6 text-2xl font-bold uppercase leading-[0.98] tracking-[-0.02em] sm:text-3xl lg:text-2xl xl:text-3xl">
                 {t("steps." + step + ".title")}
               </h3>
-              <p className="mt-4 text-base leading-relaxed text-text/75">
+              <p className="mt-4 mb-7 text-base leading-relaxed text-text/75">
                 {t("steps." + step + ".body")}
               </p>
 
-              <div className="mt-7 border-t border-divider pt-5">
+              <div className="mt-auto border-t border-divider pt-5">
                 <p className="text-xs font-semibold uppercase tracking-[0.12em] text-accent-2">
                   {t("deliverableLabel")}
                 </p>
