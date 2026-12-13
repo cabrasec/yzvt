@@ -49,7 +49,7 @@ export function Purpose() {
           </p>
         </div>
 
-        <div className="relative min-h-[26rem] min-w-0 flex-[1_1_22rem] self-stretch lg:min-h-[min(58vh,44rem)] lg:-mr-[calc(2rem+max(0px,(100vw-72rem)/2)]">
+        <div className="relative min-h-[26rem] min-w-0 flex-[1_1_22rem] self-stretch lg:min-h-[min(58vh,44rem)] lg:-mr-[calc(2rem+max(0px,(100vw-72rem)/2))]">
           <Image
             src="/img/richard-williams-aImqKqAq6I0-unsplash.jpg"
             alt={t("visual.imageAlt")}
