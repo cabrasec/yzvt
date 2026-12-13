@@ -71,7 +71,7 @@ function Optional({ label }: { label: string }) {
 }
 
 const ctaClasses =
-  "group inline-flex w-full items-center justify-center gap-2.5 border border-accent-2 bg-accent-2/[0.1] px-6 py-3 text-sm font-semibold text-text transition-colors duration-200 hover:bg-accent-2/[0.18] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-2 disabled:cursor-not-allowed disabled:opacity-45 sm:w-auto";
+  "group inline-flex w-full items-center justify-center gap-2.5 rounded-xl border border-transparent bg-accent px-6 py-3 text-sm font-bold text-background-light transition-colors duration-200 hover:bg-accent-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-2 disabled:cursor-not-allowed disabled:opacity-45 sm:w-auto";
 
 function FieldError({ id, message }: { id: string; message?: string }) {
   if (!message) return null;

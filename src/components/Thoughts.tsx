@@ -181,7 +181,7 @@ function CardMedia({
 
 function CategoryTag({ children }: { children: string }) {
   return (
-    <span className="absolute right-4 top-4 text-xs font-semibold uppercase tracking-[0.15em] text-accent-2 sm:right-6 sm:top-6">
+    <span className="absolute right-4 top-4 z-10 bg-bg/90 px-2 py-1 text-xs font-semibold uppercase tracking-[0.15em] text-accent-2 sm:right-5 sm:top-5">
       {children}
     </span>
   );
@@ -232,25 +232,30 @@ function SecondaryCard({
   light,
   category,
   title,
-}: ThoughtCard & { category: string; title: string; alt: string }) {
+  readMore,
+}: ThoughtCard & { category: string; title: string; alt: string; readMore: string }) {
   return (
-    <Link
-      href={href}
-      className={`group relative flex aspect-[16/11] flex-col justify-end overflow-hidden bg-surface ${
-        light ? "theme-light" : "theme-dark"
-      }`}
-    >
-      {media ? media(alt) : <CardMedia src={image} alt={alt} grayscale={grayscale} />}
-      <CategoryTag>{category}</CategoryTag>
-      <div className="relative z-10 bg-gradient-to-t from-bg via-bg/70 to-transparent px-5 pb-5 pt-14 sm:px-6 sm:pb-6">
+    <Link href={href} className="group flex flex-col text-text no-underline">
+      <div
+        className={`relative aspect-[16/9] overflow-hidden bg-surface ${
+          light ? "theme-light" : "theme-dark"
+        }`}
+      >
+        {media ? media(alt) : <CardMedia src={image} alt={alt} grayscale={grayscale} />}
+        <CategoryTag>{category}</CategoryTag>
+      </div>
+      <div className="pt-5">
         <h3 className="text-lg font-bold leading-snug text-text transition-colors duration-300 group-hover:text-accent-2 sm:text-xl">
           {title}
         </h3>
         <ArticleMeta insight={metaKey} className="mt-2" />
-        <ArrowRight
-          className="mt-3 h-4 w-4 text-accent-2 transition-transform duration-300 group-hover:translate-x-1"
-          aria-hidden="true"
-        />
+        <span className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-accent-2">
+          {readMore}
+          <ArrowRight
+            className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+            aria-hidden="true"
+          />
+        </span>
       </div>
     </Link>
   );
@@ -292,6 +297,7 @@ export function Thoughts() {
                   category={tMeta(`${card.metaKey}.category`)}
                   title={tMeta(`${card.metaKey}.title`)}
                   alt={tMeta(`${card.metaKey}.alt`)}
+                  readMore={t("readMore")}
                 />
               ))}
             </div>

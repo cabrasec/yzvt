@@ -160,30 +160,6 @@
     }
   }
 
-  /* Revelação progressiva de "evoluir." no Hero — clip-path da esquerda para
-     a direita, uma única vez. O texto em si nunca é ocultado da árvore de
-     acessibilidade; apenas sua apresentação visual é mascarada. */
-  .reveal-mask {
-    clip-path: inset(0 100% 0 0);
-  }
-  .reveal-mask.is-revealed {
-    animation: reveal-mask-in 1000ms cubic-bezier(0.4, 0, 0.2, 1) forwards;
-  }
-  @keyframes reveal-mask-in {
-    from {
-      clip-path: inset(0 100% 0 0);
-    }
-    to {
-      clip-path: inset(0 0% 0 0);
-    }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .reveal-mask {
-      clip-path: inset(0 0% 0 0) !important;
-      animation: none !important;
-    }
-  }
-
   /* Revelação sequencial do diagrama de fluxo do Hero (insights/planilha) —
      roda uma única vez ao carregar a página, via CSS puro (sem
      IntersectionObserver: o diagrama já está acima da dobra). */
@@ -224,4 +200,10 @@
       transform: none !important;
     }
   }
+}
+
+/* "Como trabalhamos" (desktop animado): a etapa que está no centro da tela
+   ganha a borda de destaque. */
+.process-card.is-current {
+  border-color: var(--color-accent-2);
 }
