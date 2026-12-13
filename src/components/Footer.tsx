@@ -25,7 +25,7 @@ const NAV_LINKS: FooterLink[] = [
 
 const LEGAL_LINKS: FooterLink[] = [{ key: "privacy", href: "/privacidade" }];
 
-const linkClass = "text-sm text-text/80 no-underline transition-colors duration-200 hover:text-accent-2";
+const linkClass = "inline-flex min-h-6 items-center text-sm text-text/80 no-underline transition-colors duration-200 hover:text-accent-2";
 const headingClass = "text-xs font-semibold uppercase tracking-[0.15em] text-text/50";
 
 function FooterLinkItem({
