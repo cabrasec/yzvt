@@ -21,28 +21,20 @@
     ],
     "highlight": {
       "eyebrow": "Diferencial",
-      "title": "Seguridad como código, no como checklist.",
-      "body": "En lugar de depender de que alguien recuerde configurar cada recurso de la forma correcta, convertimos las políticas de seguridad en reglas versionadas, aplicadas automáticamente con cada cambio en el entorno.",
+      "title": "Implementación de políticas de seguridad automatizadas.",
+      "body": "Políticas de seguridad aplicadas de forma consistente, con menos dependencia de configuraciones y verificaciones manuales.",
       "points": [
         {
-          "title": "Estandarización",
-          "body": "Cada entorno nace de las mismas reglas, sin configuración hecha a mano."
-        },
-        {
-          "title": "Consistencia",
-          "body": "Las políticas valen igual en prueba y producción, en todas las cuentas y proyectos."
-        },
-        {
-          "title": "Automatización",
-          "body": "Las verificaciones se ejecutan en el pipeline con cada cambio, sin pasos manuales."
-        },
-        {
-          "title": "Trazabilidad",
-          "body": "Cada regla y cada cambio quedan registrados en el control de versiones: qué cambió, cuándo y por qué."
+          "title": "Aplicación consistente",
+          "body": "Lineamientos claros para mantener los entornos alineados."
         },
         {
           "title": "Menos tareas manuales",
-          "body": "El equipo deja de revisar configuraciones una por una y pasa a ocuparse solo de las excepciones."
+          "body": "Automatización para reducir actividades repetitivas de configuración."
+        },
+        {
+          "title": "Gobernanza continua",
+          "body": "Mayor visibilidad y previsibilidad en la gestión de infraestructura."
         }
       ]
     },
@@ -56,12 +48,6 @@
       "Monitoreo y gestión de recursos y costos",
       "Rutinas de respaldo y recuperación"
     ],
-    "project": {
-      "label": "Proyecto demostrativo",
-      "title": "Pipeline de políticas de seguridad para entornos en la nube",
-      "body": "Desarrollamos un pipeline que automatiza la implementación de políticas de seguridad en entornos en la nube: las reglas se versionan junto con la infraestructura y se aplican automáticamente con cada cambio.",
-      "note": "Proyecto técnico desarrollado por Yzev para demostrar el enfoque. No es un caso de cliente."
-    },
     "ctaTitle": "¿Quieres una infraestructura segura y preparada para crecer?",
     "ctaBody": "Cuéntanos qué está frenando las cosas hoy — te decimos con franqueza si el problema es de infraestructura.",
     "ctaButtonLabel": "Hablemos"
