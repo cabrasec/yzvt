@@ -27,6 +27,12 @@ export function Hero() {
       className="relative overflow-hidden blueprint-grid py-12 sm:py-16 lg:flex lg:min-h-[min(calc(100svh-5.375rem),54rem)] lg:flex-col lg:justify-center lg:py-0"
     >
       <Container wide className="lg:pt-14 lg:pb-10">
+        <div
+          aria-hidden="true"
+          className="mb-2 hidden justify-end text-right text-xs uppercase tracking-[0.15em] text-text/60 sm:flex"
+        >
+          <span>{t("visual.topline")}</span>
+        </div>
 
         <div className="relative overflow-hidden border border-dashed border-divider px-6 py-10 sm:px-10 sm:py-14 lg:px-20 lg:py-14">
           {corners.map((position) => (
@@ -64,6 +70,9 @@ export function Hero() {
                 </Link>
               </div>
 
+              <p className="mt-10 max-w-sm border-t border-divider pt-4 text-sm italic text-text-muted">
+                {t("visual.quote")}
+              </p>
             </div>
 
             <BlueprintMark />
@@ -95,6 +104,9 @@ export function Hero() {
           ))}
         </ul>
 
+        <div className="mt-4 flex justify-end border-t border-divider pt-4 text-xs uppercase tracking-[0.15em] text-text/60">
+          <span>{t("visual.signature")}</span>
+        </div>
       </Container>
     </section>
   );

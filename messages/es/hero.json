@@ -6,6 +6,12 @@
     "lead": "A medida, documentado y pensado para la operación de pequeñas y medianas empresas — desde la infraestructura hasta automatizaciones, sistemas y productos SaaS.",
     "ctaPrimary": "Hablar sobre un proyecto",
     "ctaSecondary": "Ver qué hacemos",
+    "visual": {
+      "topline": "Ideas · Procesos · Resultados",
+      "quote": "Diseñamos software como quien diseña una estructura.",
+      "bottomline": "Arquitectura · Tecnología · Personas",
+      "signature": "Tecnología para el próximo paso"
+    },
     "proof": {
       "method": {
         "label": "Método",

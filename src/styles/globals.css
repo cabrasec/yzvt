@@ -201,3 +201,9 @@
     }
   }
 }
+
+/* "Como trabalhamos" (desktop animado): a etapa que está no centro da tela
+   ganha a borda de destaque. */
+.process-card.is-current {
+  border-color: var(--color-accent-2);
+}
