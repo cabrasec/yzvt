@@ -6,14 +6,20 @@
     "lead": "Sob medida, documentado e pensado para a operação de pequenas e médias empresas — da infraestrutura às automações, sistemas e produtos SaaS.",
     "ctaPrimary": "Conversar sobre um projeto",
     "ctaSecondary": "Ver o que fazemos",
+    "visual": {
+      "topline": "Ideias · Processos · Resultados",
+      "quote": "Projetamos software como quem projeta uma estrutura.",
+      "bottomline": "Arquitetura · Tecnologia · Pessoas",
+      "signature": "Tecnologia para o próximo passo"
+    },
     "proof": {
       "method": {
         "label": "Método",
         "text": "Quatro etapas, com o que você recebe em cada uma"
       },
-      "project": {
-        "label": "Projeto demonstrativo",
-        "text": "Pipeline de políticas de segurança em cloud"
+      "security": {
+        "label": "Infraestrutura",
+        "text": "Implementação de políticas de segurança automatizadas"
       },
       "insights": {
         "label": "Insights",
