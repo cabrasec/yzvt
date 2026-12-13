@@ -19,20 +19,9 @@
         "body": "What we build is written down, so it never depends on a single person."
       }
     },
-    "diagram": {
-      "beforeLabel": "Before",
-      "beforeItems": [
-        "Information scattered across spreadsheets and messages",
-        "Tasks that depend on someone remembering",
-        "Rework between systems that don't talk"
-      ],
-      "afterLabel": "After",
-      "afterItems": [
-        "One flow with clear steps",
-        "What repeats happens on its own",
-        "A record of what was done and why"
-      ],
-      "caption": "Not every problem needs a new system — sometimes it's just about connecting what already exists."
+    "visual": {
+      "imageAlt": "Contemporary black-and-white architectural corridor, with concrete and vertical lines in perspective",
+      "caption": "Technology built for the people who run the operation every day."
     }
   }
 }
