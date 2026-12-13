@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -23,71 +23,75 @@ export function Process({
   const t = useTranslations("Process");
   const stageRef = useRef<HTMLElement>(null);
   const cardRefs = useRef<(HTMLLIElement | null)[]>([]);
+  const [animated, setAnimated] = useState(false);
   const Heading = headingLevel;
+  const dark = surface === "dark";
+  const animationActive = dark && animated;
 
   useIsomorphicLayoutEffect(() => {
-    if (surface !== "dark") return;
+    if (!dark || !stageRef.current) {
+      setAnimated(false);
+      return;
+    }
 
-    const ctx = gsap.context(() => {
-      const media = gsap.matchMedia();
+    const media = gsap.matchMedia();
 
-      media.add(
-        "(min-width: 1024px) and (prefers-reduced-motion: no-preference)",
-        () => {
-          const elements = cardRefs.current.filter(
-            (element): element is HTMLLIElement => element !== null,
+    media.add(
+      "(min-width: 1024px) and (prefers-reduced-motion: no-preference)",
+      () => {
+        const elements = cardRefs.current.filter(
+          (element): element is HTMLLIElement => element !== null,
+        );
+
+        if (!stageRef.current || elements.length !== steps.length) return;
+
+        // Four readable cards, with a small overlap, across roughly two viewports.
+        const segmentDuration = 0.7;
+        const overlap = 0.27;
+        const travelPercent = 115;
+        const totalUnits =
+          segmentDuration * elements.length - overlap * (elements.length - 1);
+
+        const timeline = gsap.timeline({
+          scrollTrigger: {
+            trigger: stageRef.current,
+            start: "top top",
+            end: () => "+=" + window.innerHeight * totalUnits,
+            scrub: true,
+            pin: true,
+            invalidateOnRefresh: true,
+          },
+        });
+
+        const rate = (-2 * travelPercent) / segmentDuration;
+
+        elements.forEach((element, index) => {
+          const position = index * (segmentDuration - overlap);
+          const startY = travelPercent - rate * position;
+          const endY = startY + rate * totalUnits;
+
+          timeline.fromTo(
+            element,
+            { yPercent: startY },
+            { yPercent: endY, ease: "none", duration: totalUnits },
+            0,
           );
+        });
 
-          if (!stageRef.current || elements.length !== steps.length) return;
+        // Keep a static grid until the animation is actually enabled. This
+        // preserves a readable layout for reduced-motion users and no-JS cases.
+        setAnimated(true);
 
-          // The desktop sequence is intentionally shorter than the original:
-          // four readable cards, with a small overlap, across roughly two viewports.
-          const segmentDuration = 0.7;
-          const overlap = 0.27;
-          const travelPercent = 115;
-          const totalUnits =
-            segmentDuration * elements.length - overlap * (elements.length - 1);
+        return () => {
+          setAnimated(false);
+          timeline.scrollTrigger?.kill();
+          timeline.kill();
+        };
+      },
+    );
 
-          const timeline = gsap.timeline({
-            scrollTrigger: {
-              trigger: stageRef.current,
-              start: "top top",
-              end: () => "+=" + window.innerHeight * totalUnits,
-              scrub: true,
-              pin: true,
-              invalidateOnRefresh: true,
-            },
-          });
-
-          const rate = (-2 * travelPercent) / segmentDuration;
-
-          elements.forEach((element, index) => {
-            const position = index * (segmentDuration - overlap);
-            const startY = travelPercent - rate * position;
-            const endY = startY + rate * totalUnits;
-
-            timeline.fromTo(
-              element,
-              { yPercent: startY },
-              { yPercent: endY, ease: "none", duration: totalUnits },
-              0,
-            );
-          });
-
-          return () => {
-            timeline.scrollTrigger?.kill();
-            timeline.kill();
-          };
-        },
-      );
-
-      return () => media.revert();
-    }, stageRef);
-
-    return () => ctx.revert();
-  }, [surface]);
-
-  const dark = surface === "dark";
+    return () => media.revert();
+  }, [dark]);
 
   return (
     <section
@@ -96,13 +100,13 @@ export function Process({
       className={
         (dark ? "theme-dark blueprint-grid " : "theme-light ") +
         "relative border-t border-divider bg-bg py-16 text-text sm:py-20 lg:py-24 " +
-        (dark ? "lg:min-h-[100svh] lg:overflow-hidden" : "")
+        (animationActive ? "lg:min-h-[100svh] lg:overflow-hidden" : "")
       }
     >
       <div
         className={
           "relative z-0 px-6 sm:px-10 " +
-          (dark
+          (animationActive
             ? "lg:absolute lg:inset-0 lg:flex lg:items-center lg:justify-center"
             : "")
         }
@@ -122,11 +126,15 @@ export function Process({
         </Container>
       </div>
 
-      <Container className={dark ? "relative z-10 lg:static" : "relative z-10"}>
+      <Container className={animationActive ? "relative z-10 lg:static" : "relative z-10"}>
         <ol
           className={
-            "mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-14 " +
-            (dark ? "lg:absolute lg:inset-0 lg:block lg:mt-0" : "lg:grid-cols-4")
+            "mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 " +
+            (animationActive
+              ? "lg:absolute lg:inset-0 lg:block lg:mt-0"
+              : dark
+                ? "lg:grid-cols-2"
+                : "lg:grid-cols-4")
           }
         >
           {steps.map((step, index) => (
@@ -137,12 +145,12 @@ export function Process({
               }}
               className={
                 "relative flex flex-col border border-divider bg-surface p-6 sm:p-7 lg:p-8 " +
-                (dark
+                (animationActive
                   ? "lg:absolute lg:top-[15vh] lg:w-[42%] lg:max-w-[34rem] " +
                     (index % 2 === 0 ? "lg:left-[6%]" : "lg:right-[6%]")
                   : "")
               }
-              style={dark ? { zIndex: index + 1 } : undefined}
+              style={animationActive ? { zIndex: index + 1 } : undefined}
             >
               <div className="flex items-center gap-3">
                 <span className="font-mono text-sm text-accent-2">
