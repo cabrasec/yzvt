@@ -21,28 +21,20 @@
     ],
     "highlight": {
       "eyebrow": "What sets us apart",
-      "title": "Security as code, not as a checklist.",
-      "body": "Instead of relying on someone to remember to configure every resource the right way, we turn security policies into versioned rules that are applied automatically with every change to the environment.",
+      "title": "Implementation of automated security policies.",
+      "body": "Security policies applied consistently, with less reliance on manual configuration and checks.",
       "points": [
         {
-          "title": "Standardization",
-          "body": "Every environment is built from the same rules, with no hand-made configuration."
-        },
-        {
-          "title": "Consistency",
-          "body": "Policies apply the same way in test and production, across every account and project."
-        },
-        {
-          "title": "Automation",
-          "body": "Checks run in the pipeline on every change, with no manual step."
-        },
-        {
-          "title": "Traceability",
-          "body": "Every rule and every change is recorded in version control: what changed, when and why."
+          "title": "Consistent application",
+          "body": "Clear guidelines to keep environments aligned."
         },
         {
           "title": "Less manual work",
-          "body": "The team stops reviewing configurations one by one and only deals with the exceptions."
+          "body": "Automation that reduces repetitive configuration tasks."
+        },
+        {
+          "title": "Ongoing governance",
+          "body": "Greater visibility and predictability in infrastructure management."
         }
       ]
     },
@@ -56,12 +48,6 @@
       "Resource and cost monitoring and management",
       "Backup and recovery routines"
     ],
-    "project": {
-      "label": "Demonstration project",
-      "title": "Security policy pipeline for cloud environments",
-      "body": "We built a pipeline that automates the rollout of security policies in cloud environments: the rules are versioned alongside the infrastructure and applied automatically with every change.",
-      "note": "Technical project built by Yzev to demonstrate the approach. Not a client case study."
-    },
     "ctaTitle": "Want infrastructure that's secure and ready to grow?",
     "ctaBody": "Tell us what's holding things back today — we'll tell you plainly if infrastructure is the issue.",
     "ctaButtonLabel": "Let's talk"
