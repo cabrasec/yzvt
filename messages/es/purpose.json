@@ -19,20 +19,9 @@
         "body": "Lo que construimos queda registrado, para no depender de una sola persona."
       }
     },
-    "diagram": {
-      "beforeLabel": "Antes",
-      "beforeItems": [
-        "Información dispersa en hojas de cálculo y mensajes",
-        "Tareas que dependen de que alguien se acuerde",
-        "Retrabajo entre sistemas que no se comunican"
-      ],
-      "afterLabel": "Después",
-      "afterItems": [
-        "Un flujo con etapas claras",
-        "Lo que se repite ocurre solo",
-        "Historial de lo que se hizo y por qué"
-      ],
-      "caption": "No todo problema necesita un sistema nuevo — a veces basta con conectar lo que ya existe."
+    "visual": {
+      "imageAlt": "Pasillo arquitectónico contemporáneo en blanco y negro, con hormigón y líneas verticales en perspectiva",
+      "caption": "Tecnología construida para las personas que llevan adelante la operación cada día."
     }
   }
 }
