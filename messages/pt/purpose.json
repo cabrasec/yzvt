@@ -19,20 +19,9 @@
         "body": "O que construímos fica registrado, para não depender de uma pessoa só."
       }
     },
-    "diagram": {
-      "beforeLabel": "Antes",
-      "beforeItems": [
-        "Informação espalhada em planilhas e mensagens",
-        "Tarefas que dependem de alguém lembrar",
-        "Retrabalho entre sistemas que não conversam"
-      ],
-      "afterLabel": "Depois",
-      "afterItems": [
-        "Um fluxo com etapas claras",
-        "O que se repete acontece sozinho",
-        "Histórico do que foi feito e por quê"
-      ],
-      "caption": "Nem todo problema precisa de um sistema novo — às vezes é só conectar o que já existe."
+    "visual": {
+      "imageAlt": "Corredor arquitetônico contemporâneo em preto e branco, com concreto e linhas verticais em perspectiva",
+      "caption": "Tecnologia construída para as pessoas que conduzem a operação todos os dias."
     }
   }
 }
